@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>If you could buy 10% of someone's lifetime earnings, would you pick yourself?</title>
+<meta name="description" content="Warren Buffett's 1998 lecture at the University of Florida, in plain words, with diagrams and two calculators. English, Bahasa Malaysia, Bahasa Indonesia and Chinese.">
+<meta name="author" content="Reka Amorra">
+<meta property="og:title" content="If you could buy 10% of someone's lifetime earnings, would you pick yourself?">
+<meta property="og:description" content="Learning Series 001: Warren Buffett at the University of Florida, 15 October 1998. Explained in plain words, in four languages.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rekaamorra.github.io/learning-series/finance/buffett-florida-1998/">
+<link rel="canonical" href="https://rekaamorra.github.io/learning-series/finance/buffett-florida-1998/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#13263a; --muted:#5b6b7b; --line:#e6ebf1; --blue:#0b5cad;
+  --mint:#e8f6ef; --mint-b:#bfe5d1;
+  --sky:#eaf3ff; --sky-b:#c5dcf8;
+  --lav:#f1ecff; --lav-b:#d8cdf7;
+  --peach:#fff0e8; --peach-b:#f6d3c0;
+  --rose:#fdeaea; --rose-b:#f3c4c4;
+  --green:#e4f4ea; --green-b:#b7dfc6;
+  --s1:#257de0; --s2:#f47230;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:Inter,-apple-system,"Segoe UI","PingFang SC","Noto Sans SC","Microsoft YaHei",Roboto,Arial,sans-serif;font-size:17px;line-height:1.65}
+a{color:var(--blue)}
+.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.top-in{max-width:760px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.2px}
+.langs{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.langs button{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);background:#fff;color:var(--ink);padding:5px 11px;border-radius:999px;cursor:pointer}
+.langs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:28px 16px 56px}
+.kicker{display:inline-block;background:var(--lav);color:#4a3a8a;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+h1{font-size:clamp(27px,6vw,40px);line-height:1.18;font-weight:800;margin:14px 0 10px}
+.sub{color:var(--muted);font-size:18px;margin:0 0 14px}
+.by{font-size:14px;color:var(--muted);padding-bottom:16px;border-bottom:3px solid var(--ink);margin-bottom:18px}
+.btn{display:inline-block;font:inherit;font-size:14px;font-weight:700;text-decoration:none;color:#fff;background:var(--blue);padding:10px 18px;border-radius:999px}
+.btn:hover{opacity:.92}
+.btnrow{margin:6px 0 22px}
+.box{border-radius:18px;padding:18px 20px;margin:18px 0}
+.tldr{background:var(--mint);border:1px solid var(--mint-b)}
+.tldr h2{margin:0 0 8px;font-size:15px;letter-spacing:.8px;text-transform:uppercase;color:#14633f}
+.tldr ul{margin:0;padding-left:20px}
+.tldr li{margin:7px 0}
+h2.sec{font-size:24px;line-height:1.25;margin:44px 0 10px;display:flex;align-items:center;gap:12px;scroll-margin-top:70px}
+h3.subh{font-size:18px;margin:24px 0 6px}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-size:15px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+p{margin:10px 0}
+.note{font-size:14px;color:var(--muted)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 6px}
+@media(max-width:640px){.tiles{grid-template-columns:1fr 1fr}}
+.tile{border-radius:16px;padding:12px;border:1px solid}
+.tile b{display:block;font-size:21px;line-height:1.2;font-weight:800}
+.tile span{display:block;font-size:13px;line-height:1.35;color:var(--muted);margin-top:4px}
+.t1{background:var(--sky);border-color:var(--sky-b)}
+.t2{background:var(--lav);border-color:var(--lav-b)}
+.t3{background:var(--mint);border-color:var(--mint-b)}
+.t4{background:var(--peach);border-color:var(--peach-b)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.card{border-radius:18px;padding:16px 18px;border:1px solid}
+.card h3{margin:0 0 6px;font-size:15px;letter-spacing:.4px;text-transform:uppercase}
+.card ul{margin:0;padding-left:18px}
+.card li{margin:7px 0;font-size:16px}
+.buy{background:var(--mint);border-color:var(--mint-b)} .buy h3{color:#14633f}
+.short{background:var(--rose);border-color:var(--rose-b)} .short h3{color:#8a2b2b}
+.iie{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 4px}
+.pill{border-radius:999px;padding:7px 14px;font-weight:700;font-size:15px;border:1px solid var(--line);background:#fff}
+.pill.key{background:var(--ink);color:#fff;border-color:var(--ink)}
+.x{color:var(--muted);font-weight:700}
+.flow{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 14px;margin:14px 0;text-align:center}
+.fbox{display:block;max-width:440px;margin:0 auto;background:var(--sky);border:1px solid var(--sky-b);border-radius:14px;padding:9px 14px;font-weight:600;font-size:15.5px;line-height:1.4}
+.fbox.c2{background:var(--lav);border-color:var(--lav-b)}
+.fbox.c3{background:var(--peach);border-color:var(--peach-b)}
+.fbox.c4{background:var(--rose);border-color:var(--rose-b)}
+.fbox.c5{background:var(--mint);border-color:var(--mint-b)}
+.arr{font-size:18px;line-height:1.3;color:var(--muted);margin:3px 0}
+.quote{background:var(--sky);border:1px solid var(--sky-b);border-left:6px solid var(--blue);border-radius:14px;padding:14px 18px;margin:18px 0}
+.quote q{display:block;font-size:20px;line-height:1.4;font-weight:700;quotes:"\201C" "\201D"}
+.quote span{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+@media(max-width:560px){.cmp{grid-template-columns:1fr}}
+.cmp .card dl{margin:0}
+.cmp dt{font-size:12.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.cmp dd{margin:2px 0 0;font-size:16px;font-weight:600}
+.cig{background:var(--peach);border-color:var(--peach-b)} .cig h3{color:#8a4a14}
+.won{background:var(--mint);border-color:var(--mint-b)} .won h3{color:#14633f}
+.lab{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 16px 12px;margin:14px 0}
+.lab h3{margin:0 0 4px;font-size:18px}
+.ctrls{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:12px 0}
+@media(max-width:560px){.ctrls{grid-template-columns:1fr}}
+.ctrls label{display:block;font-size:14px;font-weight:600}
+.ctrls label b{font-weight:800}
+.ctrls input[type=range]{width:100%;accent-color:var(--blue);margin-top:4px}
+.ctrls input[type=number],.ctrls select{width:100%;font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);border-radius:10px;margin-top:4px;background:#fff;color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px;color:var(--ink);margin:6px 0 2px}
+.legend i{display:inline-block;width:22px;height:0;border-top:3px solid;vertical-align:middle;margin-right:6px}
+.legend i.lo{border-color:var(--s2);border-top-style:dashed}
+.legend i.hi{border-color:var(--s1)}
+.chartwrap{position:relative}
+.chartwrap svg{width:100%;height:auto;display:block;touch-action:pan-y}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px rgba(19,38,58,.12);border-radius:10px;padding:7px 10px;font-size:13px;line-height:1.45;white-space:nowrap;display:none}
+.tip b{font-weight:800}
+.outs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 4px}
+.out{border-radius:14px;padding:10px 12px;border:1px solid}
+.out span{display:block;font-size:13px;color:var(--muted)}
+.out b{display:block;font-size:clamp(18px,4.5vw,24px);font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden}
+.out.lo{background:var(--peach);border-color:var(--peach-b)}
+.out.hi{background:var(--sky);border-color:var(--sky-b)}
+.out.loss{background:var(--rose);border-color:var(--rose-b)}
+.out.need{background:var(--mint);border-color:var(--mint-b)}
+.ratio{font-size:15px;font-weight:700;margin:6px 0}
+.bars{margin:10px 0 4px}
+.brow{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;margin:6px 0;font-size:13.5px}
+@media(max-width:480px){.brow{grid-template-columns:86px 1fr}}
+.btrack{background:#f3f5f8;border-radius:6px;height:24px;position:relative;overflow:hidden}
+.bfill{height:100%;border-radius:4px;display:flex;align-items:center;justify-content:flex-end;padding-right:6px;font-weight:700;font-size:13px;color:var(--ink);min-width:44px}
+.bfill.l{background:var(--rose-b)} .bfill.n{background:var(--mint-b)}
+.tn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+@media(max-width:560px){.tn{grid-template-columns:1fr}}
+.tn .card h3{font-size:22px;letter-spacing:0}
+.tn .card p{margin:4px 0 0;font-size:16px}
+.then{background:#f6f8fa;border-color:var(--line)} .then h3{color:var(--muted)}
+.now{background:var(--sky);border-color:var(--sky-b)} .now h3{color:#0b4a8f}
+.circ{background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px;margin:14px 0}
+.circ svg{width:100%;max-width:460px;height:auto;display:block;margin:0 auto}
+.com{background:var(--peach);border-color:var(--peach-b)} .com h3{color:#8a4a14}
+.omi{background:var(--lav);border-color:var(--lav-b)} .omi h3{color:#4a3a8a}
+.gates{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 14px;margin:14px 0}
+.gstart,.gend{max-width:460px;margin:0 auto;border-radius:14px;padding:9px 14px;font-weight:700;text-align:center}
+.gstart{background:var(--lav);border:1px solid var(--lav-b)}
+.gend{background:var(--mint);border:1px solid var(--mint-b);color:#14633f}
+.garr{text-align:center;color:var(--muted);font-size:13px;font-weight:600;margin:3px 0}
+.gate{max-width:460px;margin:0 auto;display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--sky);border:1px solid var(--sky-b);border-radius:14px;padding:9px 12px}
+.gq{font-weight:600;font-size:15.5px;line-height:1.35}
+.gq b{display:inline-flex;width:24px;height:24px;border-radius:50%;background:#fff;border:1px solid var(--sky-b);font-size:12.5px;align-items:center;justify-content:center;margin-right:6px;vertical-align:1px}
+.gno{flex:none;font-size:12px;font-weight:700;color:#8a2b2b;background:var(--rose);border:1px solid var(--rose-b);border-radius:999px;padding:3px 9px;max-width:42%;text-align:center;line-height:1.3}
+.caps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+@media(max-width:560px){.caps{grid-template-columns:1fr}}
+.cap{border-radius:16px;padding:12px 14px;border:1px solid}
+.cap b{display:block;font-size:16px}
+.cap span{display:block;font-size:15px;color:var(--muted);margin-top:2px}
+.c-k{background:var(--sky);border-color:var(--sky-b)}
+.c-t{background:var(--lav);border-color:var(--lav-b)}
+.c-m{background:var(--mint);border-color:var(--mint-b)}
+.c-c{background:var(--peach);border-color:var(--peach-b)}
+.ownline{font-weight:600;margin:14px 0 4px}
+.steps{display:grid;gap:12px;margin:12px 0}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.badge{flex:none;width:34px;height:34px;border-radius:50%;background:var(--lav);color:#4a3a8a;font-weight:800;display:flex;align-items:center;justify-content:center;border:1px solid var(--lav-b)}
+.step h3{margin:0 0 3px;font-size:17px}
+.step p{margin:4px 0 0;font-size:16px}
+.save{background:var(--peach);border:1px solid var(--peach-b)}
+.save h2{margin:0 0 8px;font-size:20px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:10px 0;cursor:pointer}
+.chk input{margin-top:5px;width:19px;height:19px;flex:none;accent-color:#2f7d57}
+.linkbtn{font:inherit;font-size:14px;font-weight:600;background:#fff;border:1px solid var(--peach-b);border-radius:999px;padding:6px 14px;cursor:pointer;color:var(--ink);margin-top:6px}
+.caveats{background:#f6f8fa;border:1px solid var(--line)}
+.caveats h2{margin:0 0 6px;font-size:18px}
+.caveats ul{margin:0;padding-left:20px}
+.caveats li{margin:9px 0;font-size:15.5px}
+details{margin:22px 0;border:1px solid var(--line);border-radius:18px;padding:14px 18px}
+summary{cursor:pointer;font-weight:700}
+details ol{padding-left:22px;margin:10px 0 4px}
+details li{margin:8px 0;font-size:15px;word-break:break-word}
+.bio{display:flex;gap:14px;align-items:center;margin:22px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+.av{flex:none;width:48px;height:48px;border-radius:50%;background:var(--lav);border:1px solid var(--lav-b);color:#4a3a8a;font-weight:800;display:flex;align-items:center;justify-content:center}
+.bio div:last-child{font-size:15px;color:var(--muted)}
+footer{font-size:13.5px;color:var(--muted);margin-top:14px}
+@media print{.top,.btnrow,.linkbtn{display:none}.box,.card,.step{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <div class="brand">Reka Amorra</div>
+  <div class="langs" id="langs">
+    <button data-l="en">EN</button><button data-l="bm">BM</button><button data-l="id">ID</button><button data-l="zh">中文</button>
+  </div>
+</div></div>
+
+<main id="root"></main>
+
+<script>
+// Put the LinkedIn post link here once the post is live. Both "Comment on LinkedIn" buttons use it.
+var LINKEDIN_POST_URL = "";
+
+var C = {
+/* ===================== ENGLISH ===================== */
+en:{
+loc:"en-MY", html:"en", cur:"MYR",
+kicker:`Learning Series · 001`,
+title:`If you could buy 10% of someone's lifetime earnings, would you pick yourself?`,
+sub:`Warren Buffett's 1998 lecture at the University of Florida, in plain words, with diagrams and two calculators.`,
+by:`By Reka Amorra · 3 Dec 2026 · 12 min read`,
+comment:`Comment on LinkedIn`,
+tldrH:`TL;DR`,
+tldr:[
+`On <b>15 October 1998</b>, Warren Buffett spoke to business students at the University of Florida. A short talk, then more than an hour of questions.`,
+`His opening game: if you could own <b>10% of one classmate's earnings for life</b>, who would you pick? Not the smartest one. The one with integrity and good habits.`,
+`On money: <b>time helps a wonderful business and hurts a poor one</b>, even a cheap one. And never risk what you need to get something you don't need.`,
+`Below: his main ideas explained, two calculators to try, and my own notes on using them as an affiliate in Malaysia and Indonesia.`],
+intro:[
+`I first saw this lecture as a short clip. Then I read the whole transcript, and the clip turned out to be a small slice of it. The rest is better.`,
+`Some context. It was October 1998. A few weeks earlier, a famous US hedge fund called Long-Term Capital Management had nearly collapsed. The dot-com boom was heating up. Our side of the world was in the middle of the Asian financial crisis. Buffett was 68, and he talked to the students like an uncle who happens to be very good at sums.`,
+`It was the first talk in a series paid for by the Graham-Buffett Teaching Endowment, set up in 1997 with a US$1 million gift from Mason Hawkins, a 1970 graduate of the university. I follow Buffett's order where I can, and add the explanation that short clips leave out.`],
+tiles:[[`15 Oct 1998`,`Date of the lecture and Q&amp;A`],[`3`,`Qualities he hires for: integrity, intelligence, energy`],[`1%`,`Cost for Berkshire to borrow yen for 10 years, in 1998`],[`US$3.6bn`,`Put in by 14 firms to rescue LTCM, Sept 1998`]],
+tileNote:`Sources: the lecture transcript and Federal Reserve History. Full list at the end.`,
+s1:{h:`Would you buy 10% of yourself?`,
+p:[`Buffett opened with a game. Imagine you can buy 10% of one classmate's earnings for the rest of their life. You cannot pick someone because their father is rich. You have to judge the person.`,
+`Then the second half. You must also sell one classmate short. That means you pay 10% of whatever they earn. Who would you choose for that?`,
+`People rarely pick the one with the best grades. They pick the one who is honest, generous, keeps promises and gives credit to others. And they short the one who is greedy, boastful or cuts corners.`,
+`His point was simple. Everyone in that room already had the brains and the energy, or they would not be there. What separated them was character, and character is mostly a choice.`],
+buyH:`Buy 10% of`, buy:[`Honest`,`Generous`,`Keeps promises`,`Gives credit to others`,`Easy to work with`,`Admits mistakes`],
+shortH:`Sell short`, short:[`Greedy`,`Boastful`,`Dishonest`,`Cuts corners`,`Takes credit for others' work`,`Unreliable`],
+listNote:`Typical answers to the exercise. Your own lists may look different.`,
+iieH:`Integrity, intelligence, energy`, tags:[`Integrity`,`Intelligence`,`Energy`], iieCap:`Without the first, the other two become a risk.`,
+iie:[`Buffett borrowed this from Pete Kiewit, a businessman in Omaha who hired people on three things: integrity, intelligence and energy. If someone lacks the first, the other two can hurt you. A smart, hard-working person with no integrity can do a lot of damage, and do it quickly.`,
+`This is also why the 10% game works. Over a whole career, integrity is what makes the other two pay off.`]},
+s2:{h:`Habits feel light until they are heavy`,
+p:[`Buffett said the qualities on both lists are mostly habits. Nobody is born generous or dishonest. You build these patterns by repeating them, and you can also drop them.`,
+`The catch is timing. At 20, a habit is easy to change. Later it gets much harder. He said he knew people his own age, and people 20 years younger, who were stuck in patterns that were hurting them.`,
+`His tip was to write it down. Put the qualities you admire on one side of a page and the ones that put you off on the other. His teacher, Ben Graham, did something similar as a teenager. He picked the people he admired and set out to copy their good habits.`],
+chain:[`Small actions you repeat`,`Habits`,`Character`,`Reputation, and the life that follows`],
+chainCap:`Illustration of the idea, not data.`,
+p2:[`None of this costs money, which is probably why he put it first. A student with no savings can already start buying the right 10%.`]},
+s3:{h:`Time is the friend of a wonderful business`,
+p:[`Buffett started out buying what he called cigar butts. These are very cheap shares in poor businesses. Like a cigar butt on the street, there is one last puff left, and the puff is free. He told the students about a windmill company he bought this way. It made him money once and nothing after that.`,
+`Later he learned that a cheap price cannot save a poor business. If a business earns little on the money inside it, every year you hold it works against you. A wonderful business is the opposite. It earns well, puts its profits back to good use, and each year makes the next one easier.`],
+quote:`Time is the friend of the wonderful business`, quoteBy:`Warren Buffett, University of Florida, 15 October 1998`,
+p2:[`The rest of his line says the same thing in reverse: time is the enemy of a poor business.`,
+`His favourite example was See's Candies, a chocolate company Berkshire owns. Customers loved the brand, so See's could raise prices a little each year without needing much new money. That is what he means by a moat: something that keeps competitors away, like a moat around a castle. He also said Coca-Cola's moat was getting wider, because people around the world link the drink to happy moments.`],
+cmpA:`Cigar butt`, cmpB:`Wonderful business`,
+rows:[[`What attracts you`,`A cheap price`,`Strong, lasting economics`],[`Return on its money`,`Low`,`High, and it lasts`],[`Profits`,`Little worth reinvesting in`,`Put back to good use`],[`What time does`,`Works against you`,`Works for you`]],
+labH:`Try it: the compounding lab`,
+labIntro:`Same starting money, two different yearly returns. Move the sliders and watch how far apart the lines end up.`,
+lab:{amount:`Starting amount`,cur:`Currency`,years:`Years`,low:`Lower return`,high:`Higher return`,perYear:`% a year`,lowOut:`At the lower return`,highOut:`At the higher return`,ratio:`The higher return ends with {x}× more.`,yr:`Year`,chart:`Growth of the starting amount at two yearly returns`},
+labNote:`Illustration only. Assumes the same return every year, all gains reinvested, no tax, fees or inflation. Real returns go up and down, and can be negative.`},
+s4:{h:`Cheap money does not fix a weak business`,
+p:[`A student asked about Japan. Buffett said he is not a macro person, but he had noticed something odd. Berkshire could borrow yen for 10 years at about 1%. So any yen investment earning more than 1% would be profit.`,
+`To avoid currency risk, he would need to buy something priced in yen: Japanese property or Japanese companies. He had looked, and found nothing. Japanese companies at the time earned low returns on equity, around 4 to 6%. Cheap borrowing does not help much when the businesses you can buy earn so little.`,
+`The lesson travels well. A low interest rate does not turn a weak business into a good one. It only makes the weakness cheaper to carry, for a while.`],
+then:`Yen borrowing was cheap, but he found nothing in Japan worth buying.`,
+now:`Berkshire said it had bought slightly more than 5% of five big Japanese trading houses: Itochu, Marubeni, Mitsubishi, Mitsui and Sumitomo. It also had ¥625.5 billion of yen bonds outstanding, so its exposure to the yen–dollar rate was small.`,
+p2:[`Borrow in yen, buy good businesses in yen. It is the 1998 idea, carried out 22 years later, once he found businesses he liked at prices he liked.`]},
+s5:{h:`Know the edge of your circle`,
+p:[`Buffett said he only buys businesses he understands, where he can roughly guess what they will look like in ten years. Chewing gum, yes. He did not buy Microsoft. Not because it was a bad company, he said, but because he did not understand it well enough.`,
+`He called this the circle of competence. The size of your circle does not matter much. Knowing where it ends matters a lot. Inside it you can judge. Outside it you are guessing, even when it feels like you know.`],
+circ:{out:`Outside: guessing`,mid:`Learning zone`,in1:`Inside:`,in2:`you understand it`},
+circCap:`Illustration of the idea.`,
+p2:[`When asked about electric utilities, he said changes in the rules made it hard to see who would make money, so he would pass. Saying "I don't know this one" is part of the method.`,
+`To widen the circle, he described the "scuttlebutt" approach, a term made famous by the investor Phil Fisher: talk to customers, suppliers and competitors, and ask who is best and why.`]},
+s6:{h:`Never risk what you need for what you don't need`,
+p:[`The talk came a few weeks after the near-collapse of Long-Term Capital Management (LTCM). The fund was run by some of the cleverest people in finance, with two Nobel prize winners among them. Buffett knew many of them and said they were not bad people.`,
+`A group led by Buffett had even offered to buy the fund. Fortune put the offer at about US$4 billion. It did not go through. On 23 September 1998, 14 banks and brokers put in US$3.6 billion instead, in a deal the Federal Reserve helped arrange without lending its own money.`,
+`What went wrong, in his view, was simple. They borrowed heavily and trusted their maths models too much. The models said a loss that big was close to impossible. Then it happened. To make money they had no need for, he said,`],
+quote:`they risked what they did have and did need`, quoteBy:`Warren Buffett on LTCM, 15 October 1998`,
+p2:[`He mentioned a book title he liked: <i>You Only Have to Get Rich Once</i>, by Walter Gutman. If you have US$110 million, going to US$120 million changes nothing in your life. Losing everything changes everything. So no extra gain is worth even a small chance of ruin.`,
+`Berkshire avoids heavy borrowing for the same reason. A person with no leverage can be wrong for a while and still be standing.`],
+chain:[`Very smart people, very confident models`,`A lot of borrowed money`,`Markets move in a way the models called close to impossible`,`Lenders want their money back, positions are sold at bad prices`,`Near-collapse, then a rescue`],
+chainCap:`Simplified picture of what happened, drawn for this page.`,
+calcH:`Try it: the loss recovery calculator`,
+calcIntro:`Losses and gains are not equal. After a big loss, you need a much bigger gain just to get back to where you started.`,
+calc:{loss:`If you lose`,need:`Gain needed to get back`,left:`What is left of {amt}`,lossBar:`Loss`,needBar:`Gain needed`},
+calcNote:`The rule: after losing L%, you need L ÷ (100 − L) × 100% to recover. Lose 50%, and you need +100%. The starting amount follows the compounding lab above.`},
+s7:{h:`The mistakes nobody sees`,
+p:[`Buffett split mistakes into two kinds. Commission is doing something wrong, like buying the wrong thing. Omission is not doing something you should have done. The first kind shows up in your statement. The second kind never shows up anywhere.`,
+`He said his biggest mistakes were omissions: things he understood and still did not buy. He named healthcare stocks around the time of the Clinton health plan, and Fannie Mae in the mid-1980s. On the commission side, he named US Air preferred shares.`],
+comH:`Commission: you can see it`, com:[`Bought the wrong thing`,`Paid too much`,`Shows up in your account`],
+omiH:`Omission: you cannot see it`, omi:[`Understood it, and did not act`,`Growth you never got`,`Shows up nowhere`],
+p2:[`This is not a reason to buy everything. It means that when you have done the homework, you understand the thing and the price is right, sitting still is also a decision. Sometimes it is the expensive one. Patience is waiting for the right chance. Paralysis is not acting when it is right in front of you.`]},
+s8:{h:`Six questions before you buy anything`,
+intro:`Buffett used no slides. I put these six questions together from what he says across the talk. If any answer is no, stop, or go back and learn more.`,
+start:`An idea`,
+gates:[`Do I understand this business?`,`Does it have a moat that will last?`,`Does it earn good returns on its money?`,`Do I trust the people running it?`,`Is the price sensible?`,`If I am wrong, can I survive it?`],
+no:`No → stop, or learn more`, yes:`Yes`,
+end:`Buy, then keep watching the business, not the daily price`,
+p2:[`On diversification he gave two answers. Most people, who do not want to study businesses, should simply own an index fund. Someone who really knows businesses needs only about six good ones, he said. Adding more beyond that tends to make the average worse.`]},
+s9:{h:`Apply it to life`,
+p:[`The last question was how to live a happier life. His answer had little to do with money. Do work you enjoy. Work with people you like and admire. He said it makes no sense to keep taking jobs you dislike because they look good on a CV.`,
+`He also said he would not marry for money. And he talked about luck. He described what he called the ovarian lottery: imagine choosing where to be born before you know which country or family you will get. He was lucky, he said, to be born in the US with a skill the market pays well for.`],
+capH:`Four kinds of capital you can build`,
+caps:[[`Knowledge`,`What you understand, and where your circle ends.`],[`Trust`,`What people say about you when you are not in the room.`],[`Money`,`Savings and assets that keep working while you rest.`],[`Character`,`The habits from section 2, done every day.`]],
+capCap:`My own framework, built from his ideas.`},
+own:{h:`What I take from it, as an affiliate in Malaysia and Indonesia`,
+note:`The following are my own analysis, not findings from the sources.`,
+cards:[
+[`Paylater is a small LTCM`,`Buy now pay later, credit cards and online loans (pinjol in Indonesia) work like leverage. You get the thing today and pay later, with fees if something goes wrong. Buffett's LTCM rule fits here: don't put rent or school-fee money at risk for things you don't need.`],
+[`Cheap products are cigar butts`,`A cheap product with a big commission can pay once. If it breaks, the buyer remembers my face, not the brand. A good product that people buy again keeps paying, so time works for me. I'd rather earn less per sale on something I'm happy to recommend twice.`],
+[`My circle is what I have used`,`If I haven't tried it, I'm outside my circle. Skincare I use every day, yes. An investing app I don't understand, no, even if the commission is big. "I don't know this one" is a fine answer.`],
+[`Followers are not the moat`,`A big follower count can shrink with one algorithm change. The moat is the people who come back because my last recommendation was right.`],
+[`My omissions are boring ones`,`The savings I didn't start, the course I kept postponing, the habit for "next month". None of it shows up as a loss. It shows up later as choices I don't have.`],
+[`Run the 10% game once a year`,`Write the two lists. Pick one habit from the buy side to build and one from the short side to drop. That's it. Small, and it adds up.`]]},
+check:{h:`Save this: a daily reset`,
+items:[`Did I keep my word today, even on small things?`,`Did I practise one habit from my buy list?`,`Did I stay inside what I understand?`,`Did I spend time with people I admire?`,`Did I put time or money into something that grows?`,`Did I avoid risking what I need for what I don't need?`,`Did I decide calmly, not from fear or excitement?`,`Is there something I understand and keep putting off?`],
+reset:`Clear ticks`, saved:`Ticks are saved in this browser only.`},
+cav:{h:`Please note`, items:[
+[`Not financial advice.`,`This is a learning note. Nothing here tells you to buy or sell anything. Talk to a licensed adviser before big money decisions.`],
+[`Paraphrased and simplified.`,`Buffett's points are summarised in my own words from the public transcript. Only two short lines are quoted. The talk is long, so read or watch it for the full picture.`],
+[`Independent.`,`This page is not affiliated with, endorsed by or connected to Warren Buffett, Berkshire Hathaway or the University of Florida. Companies are named only because they come up in the talk.`],
+[`My diagrams, not his slides.`,`The diagrams, the six questions and the calculators are my own illustrations of his ideas. Calculator results assume a fixed yearly return with no tax, fees or inflation.`],
+[`Own views.`,`The views here are my own and do not represent any organisation.`],
+[`Privacy.`,`The calculators run only in your browser. Your checklist ticks stay in this browser on this device, and nothing is sent to me or anyone else. The page loads fonts from Google Fonts. This follows the spirit of Malaysia's Personal Data Protection Act 2010 (PDPA) and Indonesia's Personal Data Protection Law (UU PDP, Law No. 27 of 2022).`],
+[`AI-assisted.`,`Research and drafting were assisted by AI tools. Facts were checked against the sources listed below.`]]},
+srcH:`Sources and credit`,
+srcIntro:`All ideas in the talk belong to Warren Buffett. Thanks to the University of Florida and the Graham-Buffett Teaching Endowment for hosting it, and to the people who transcribed and shared it.`,
+bio:`Reka Amorra writes short research briefs and learning notes on affiliate marketing, money basics and creator life for Malaysia and Indonesia.`,
+copy:`© 2026 Reka Amorra, Learning Series`
+},
+
+/* ===================== BAHASA MALAYSIA ===================== */
+bm:{
+loc:"ms-MY", html:"ms", cur:"MYR",
+kicker:`Siri Belajar · 001`,
+title:`Jika anda boleh membeli 10% daripada pendapatan seumur hidup seseorang, adakah anda akan memilih diri sendiri?`,
+sub:`Syarahan Warren Buffett di University of Florida pada tahun 1998, dalam bahasa mudah, dengan rajah dan dua kalkulator.`,
+by:`Oleh Reka Amorra · 3 Dis 2026 · 12 minit bacaan`,
+comment:`Komen di LinkedIn`,
+tldrH:`Ringkasnya`,
+tldr:[
+`Pada <b>15 Oktober 1998</b>, Warren Buffett bercakap kepada pelajar perniagaan di University of Florida. Ucapannya pendek, kemudian lebih sejam sesi soal jawab.`,
+`Permainan pembukanya: jika anda boleh memiliki <b>10% daripada pendapatan seorang rakan sekelas seumur hidupnya</b>, siapa yang anda pilih? Bukan yang paling pandai. Yang berintegriti dan mempunyai tabiat baik.`,
+`Tentang wang: <b>masa membantu perniagaan yang hebat dan merugikan perniagaan yang lemah</b>, walaupun dibeli murah. Dan jangan sesekali mempertaruhkan apa yang anda perlukan untuk mendapatkan apa yang anda tidak perlukan.`,
+`Di bawah: idea utamanya berserta penjelasan, dua kalkulator untuk dicuba, dan catatan saya sendiri tentang cara menggunakannya sebagai affiliate di Malaysia dan Indonesia.`],
+intro:[
+`Saya mula-mula terjumpa syarahan ini melalui klip pendek. Kemudian saya baca transkrip penuhnya, dan rupa-rupanya klip itu hanya secebis kecil. Bahagian selebihnya lebih bagus.`,
+`Sedikit latar belakang. Waktu itu Oktober 1998. Beberapa minggu sebelumnya, sebuah dana lindung nilai terkenal di Amerika, Long-Term Capital Management, hampir runtuh. Ledakan dot-com sedang memuncak. Rantau kita pula sedang dilanda krisis kewangan Asia. Buffett berumur 68 tahun, dan dia bercakap dengan pelajar seperti seorang pakcik yang kebetulan sangat pandai mengira.`,
+`Ini syarahan pertama dalam satu siri yang dibiayai oleh Graham-Buffett Teaching Endowment, yang ditubuhkan pada 1997 dengan sumbangan US$1 juta daripada Mason Hawkins, graduan universiti itu tahun 1970. Saya ikut susunan Buffett setakat yang boleh, dan menambah penjelasan yang biasanya tertinggal dalam klip pendek.`],
+tiles:[[`15 Okt 1998`,`Tarikh syarahan dan soal jawab`],[`3`,`Kualiti yang dicari ketika mengambil pekerja: integriti, kecerdasan, tenaga`],[`1%`,`Kos Berkshire meminjam yen selama 10 tahun, pada 1998`],[`US$3.6 bilion`,`Disuntik oleh 14 firma untuk menyelamatkan LTCM, Sept 1998`]],
+tileNote:`Sumber: transkrip syarahan dan Federal Reserve History. Senarai penuh di hujung.`,
+s1:{h:`Sanggupkah anda membeli 10% diri anda sendiri?`,
+p:[`Buffett membuka dengan satu permainan. Bayangkan anda boleh membeli 10% daripada pendapatan seorang rakan sekelas sepanjang hayatnya. Anda tidak boleh memilih seseorang kerana bapanya kaya. Anda perlu menilai orangnya.`,
+`Kemudian bahagian kedua. Anda juga mesti "short" seorang rakan sekelas. Maksudnya, anda membayar 10% daripada apa sahaja yang dia peroleh. Siapa yang anda pilih untuk itu?`,
+`Jarang orang memilih yang paling cemerlang dalam peperiksaan. Mereka memilih yang jujur, pemurah, menepati janji dan memberi pengiktirafan kepada orang lain. Dan mereka "short" yang tamak, suka menunjuk-nunjuk atau suka mengambil jalan pintas.`,
+`Maksudnya mudah. Semua orang dalam dewan itu sudah ada otak dan tenaga, jika tidak mereka tidak akan berada di situ. Yang membezakan mereka ialah peribadi, dan peribadi kebanyakannya satu pilihan.`],
+buyH:`Beli 10% daripada`, buy:[`Jujur`,`Pemurah`,`Menepati janji`,`Memberi pengiktirafan kepada orang lain`,`Senang bekerjasama`,`Mengaku silap`],
+shortH:`Jual short`, short:[`Tamak`,`Suka menunjuk-nunjuk`,`Tidak jujur`,`Suka mengambil jalan pintas`,`Mengaku hasil kerja orang lain`,`Tidak boleh diharap`],
+listNote:`Jawapan biasa dalam latihan ini. Senarai anda mungkin berbeza.`,
+iieH:`Integriti, kecerdasan, tenaga`, tags:[`Integriti`,`Kecerdasan`,`Tenaga`], iieCap:`Tanpa yang pertama, dua yang lain menjadi risiko.`,
+iie:[`Buffett meminjam idea ini daripada Pete Kiewit, seorang ahli perniagaan di Omaha yang mengambil pekerja berdasarkan tiga perkara: integriti, kecerdasan dan tenaga. Jika seseorang tiada yang pertama, dua yang lain boleh memudaratkan anda. Orang yang bijak dan rajin tetapi tiada integriti boleh membuat banyak kerosakan, dan dengan cepat.`,
+`Inilah juga sebab permainan 10% itu berkesan. Sepanjang kerjaya, integritilah yang membuatkan kecerdasan dan tenaga membuahkan hasil.`]},
+s2:{h:`Tabiat terasa ringan, sehingga ia menjadi berat`,
+p:[`Buffett berkata kualiti dalam kedua-dua senarai itu kebanyakannya tabiat. Tiada orang yang lahir pemurah atau tidak jujur. Kita membina corak ini dengan mengulanginya, dan kita juga boleh meninggalkannya.`,
+`Masalahnya ialah masa. Pada umur 20 tahun, tabiat mudah diubah. Selepas itu ia jauh lebih sukar. Dia berkata dia mengenali orang yang sebaya dengannya, malah 20 tahun lebih muda, yang terperangkap dalam tabiat yang merosakkan diri mereka sendiri.`,
+`Tipnya: tulis. Letakkan kualiti yang anda kagumi di sebelah kertas, dan yang anda tidak suka di sebelah lagi. Gurunya, Ben Graham, melakukan perkara yang hampir sama ketika remaja. Dia memerhatikan orang yang dikaguminya dan berusaha meniru tabiat baik mereka.`],
+chain:[`Tindakan kecil yang diulang`,`Tabiat`,`Peribadi`,`Reputasi, dan kehidupan yang menyusul`],
+chainCap:`Gambaran idea, bukan data.`,
+p2:[`Semua ini tidak memerlukan wang, mungkin sebab itu dia meletakkannya di awal. Seorang pelajar tanpa simpanan pun sudah boleh mula "membeli" 10% yang betul.`]},
+s3:{h:`Masa ialah kawan kepada perniagaan yang hebat`,
+p:[`Buffett bermula dengan membeli apa yang dipanggilnya "puntung cerut": saham yang sangat murah dalam perniagaan yang lemah. Seperti puntung cerut di tepi jalan, masih ada satu sedutan terakhir, dan sedutan itu percuma. Dia bercerita tentang sebuah syarikat kincir angin yang dibelinya dengan cara ini. Ia memberi untung sekali, kemudian tiada apa-apa lagi.`,
+`Lama-kelamaan dia belajar bahawa harga murah tidak dapat menyelamatkan perniagaan yang lemah. Jika perniagaan itu menghasilkan pulangan kecil atas modalnya, setiap tahun anda memegangnya akan merugikan anda. Perniagaan yang hebat sebaliknya. Ia menjana untung yang baik, melabur semula keuntungannya dengan bijak, dan setiap tahun memudahkan tahun berikutnya.`],
+quote:`Masa ialah kawan kepada perniagaan yang hebat`, quoteBy:`Warren Buffett, University of Florida, 15 Oktober 1998 (terjemahan saya)`,
+p2:[`Sambungan ayatnya menyebut perkara yang sama secara terbalik: masa ialah musuh kepada perniagaan yang lemah.`,
+`Contoh kegemarannya ialah See's Candies, syarikat coklat milik Berkshire. Pelanggan sangat menyayangi jenama itu, jadi See's boleh menaikkan harga sedikit setiap tahun tanpa memerlukan banyak modal baharu. Itulah yang dimaksudkannya dengan "parit": sesuatu yang menghalang pesaing, seperti parit yang mengelilingi kota. Dia juga berkata parit Coca-Cola semakin lebar, kerana orang di seluruh dunia mengaitkan minuman itu dengan saat-saat gembira.`],
+cmpA:`Puntung cerut`, cmpB:`Perniagaan hebat`,
+rows:[[`Apa yang menarik`,`Harga murah`,`Ekonomi yang kukuh dan tahan lama`],[`Pulangan atas modal`,`Rendah`,`Tinggi, dan berkekalan`],[`Keuntungan`,`Tiada tempat yang baik untuk dilabur semula`,`Dilabur semula dengan baik`],[`Kesan masa`,`Merugikan anda`,`Menguntungkan anda`]],
+labH:`Cuba sendiri: makmal pengkompaunan`,
+labIntro:`Modal permulaan yang sama, dua kadar pulangan tahunan yang berbeza. Gerakkan peluncur dan lihat betapa jauh jarak dua garisan itu di hujungnya.`,
+lab:{amount:`Modal permulaan`,cur:`Mata wang`,years:`Tahun`,low:`Pulangan lebih rendah`,high:`Pulangan lebih tinggi`,perYear:`% setahun`,lowOut:`Pada pulangan lebih rendah`,highOut:`Pada pulangan lebih tinggi`,ratio:`Pulangan lebih tinggi berakhir dengan {x}× lebih banyak.`,yr:`Tahun`,chart:`Pertumbuhan modal permulaan pada dua kadar pulangan tahunan`},
+labNote:`Ilustrasi sahaja. Andaian: pulangan sama setiap tahun, semua keuntungan dilabur semula, tiada cukai, yuran atau inflasi. Pulangan sebenar naik turun, dan boleh menjadi negatif.`},
+s4:{h:`Pinjaman murah tidak membaiki perniagaan yang lemah`,
+p:[`Seorang pelajar bertanya tentang Jepun. Buffett berkata dia bukan orang makroekonomi, tetapi dia perasan satu perkara yang pelik. Berkshire boleh meminjam yen selama 10 tahun pada kadar kira-kira 1%. Jadi apa-apa pelaburan dalam yen yang memberi pulangan lebih daripada 1% ialah untung.`,
+`Untuk mengelakkan risiko mata wang, dia perlu membeli sesuatu dalam yen: hartanah Jepun atau syarikat Jepun. Dia sudah mencari, tetapi tidak menjumpai apa-apa. Syarikat Jepun waktu itu memperoleh pulangan ekuiti yang rendah, sekitar 4 hingga 6%. Pinjaman murah tidak banyak membantu jika perniagaan yang boleh dibeli hanya menjana pulangan sekecil itu.`,
+`Pengajarannya terpakai di mana-mana. Kadar faedah yang rendah tidak mengubah perniagaan yang lemah menjadi baik. Ia hanya menjadikan kelemahan itu lebih murah untuk ditanggung, buat sementara waktu.`],
+then:`Meminjam yen memang murah, tetapi dia tidak menjumpai apa-apa di Jepun yang berbaloi dibeli.`,
+now:`Berkshire mengumumkan ia telah membeli sedikit melebihi 5% saham dalam lima syarikat dagangan besar Jepun: Itochu, Marubeni, Mitsubishi, Mitsui dan Sumitomo. Ia juga mempunyai bon yen terkumpul bernilai ¥625.5 bilion, jadi pendedahannya kepada kadar tukaran yen-dolar adalah kecil.`,
+p2:[`Pinjam dalam yen, beli perniagaan yang baik dalam yen. Itulah idea tahun 1998, dilaksanakan 22 tahun kemudian, apabila dia akhirnya menjumpai perniagaan yang disukainya pada harga yang munasabah.`]},
+s5:{h:`Kenali sempadan bulatan anda`,
+p:[`Buffett berkata dia hanya membeli perniagaan yang difahaminya, iaitu perniagaan yang boleh diagak keadaannya sepuluh tahun akan datang. Gula-gula getah, ya. Dia tidak membeli Microsoft. Bukan kerana syarikat itu tidak bagus, katanya, tetapi kerana dia tidak cukup memahaminya.`,
+`Dia memanggil ini bulatan kecekapan (circle of competence). Besar atau kecilnya bulatan itu tidak begitu penting. Yang penting, anda tahu di mana sempadannya. Di dalam bulatan, anda boleh menilai. Di luar bulatan, anda sebenarnya meneka, walaupun terasa seperti tahu.`],
+circ:{out:`Di luar: meneka`,mid:`Zon belajar`,in1:`Di dalam:`,in2:`anda faham`},
+circCap:`Gambaran idea.`,
+p2:[`Apabila ditanya tentang syarikat utiliti elektrik, dia berkata perubahan peraturan menyukarkan untuk melihat siapa yang akan untung, jadi dia memilih untuk tidak masuk. Berani berkata "yang ini saya tidak tahu" ialah sebahagian daripada kaedahnya.`,
+`Untuk membesarkan bulatan itu, dia menyebut pendekatan "scuttlebutt", istilah yang dipopularkan oleh pelabur Phil Fisher: bercakap dengan pelanggan, pembekal dan pesaing, dan tanya siapa yang terbaik serta mengapa.`]},
+s6:{h:`Jangan pertaruhkan apa yang anda perlukan untuk apa yang anda tidak perlukan`,
+p:[`Syarahan ini berlaku beberapa minggu selepas Long-Term Capital Management (LTCM) hampir runtuh. Dana itu diuruskan oleh antara orang paling bijak dalam dunia kewangan, termasuk dua pemenang Hadiah Nobel. Buffett mengenali ramai daripada mereka dan berkata mereka bukan orang jahat.`,
+`Satu kumpulan yang diketuai Buffett pernah menawarkan untuk membeli dana itu. Fortune menganggarkan tawaran itu sekitar US$4 bilion. Ia tidak menjadi. Pada 23 September 1998, 14 bank dan firma broker menyuntik US$3.6 bilion sebagai ganti, dalam perjanjian yang dibantu oleh Rizab Persekutuan AS tanpa meminjamkan wangnya sendiri.`,
+`Pada pandangannya, puncanya mudah. Mereka meminjam terlalu banyak dan terlalu percaya kepada model matematik. Model itu mengatakan kerugian sebesar itu hampir mustahil. Kemudian ia berlaku. Untuk mendapat wang yang mereka tidak perlukan, katanya,`],
+quote:`mereka mempertaruhkan apa yang mereka ada dan memang perlukan`, quoteBy:`Warren Buffett tentang LTCM, 15 Oktober 1998 (terjemahan saya)`,
+p2:[`Dia menyebut satu tajuk buku yang disukainya: <i>You Only Have to Get Rich Once</i> (Anda hanya perlu kaya sekali), tulisan Walter Gutman. Jika anda sudah ada US$110 juta, naik ke US$120 juta tidak mengubah apa-apa dalam hidup anda. Kehilangan segala-galanya pula mengubah semuanya. Jadi tiada keuntungan tambahan yang berbaloi, walaupun peluang untuk muflis itu kecil.`,
+`Atas sebab yang sama, Berkshire mengelak daripada berhutang besar. Orang yang tidak berhutang boleh tersilap untuk satu tempoh dan masih berdiri.`],
+chain:[`Orang yang sangat bijak, model yang sangat yakin`,`Banyak wang pinjaman`,`Pasaran bergerak dengan cara yang dianggap hampir mustahil oleh model`,`Pemberi pinjaman mahu wang mereka kembali, aset dijual pada harga teruk`,`Hampir runtuh, lalu diselamatkan`],
+chainCap:`Gambaran ringkas tentang apa yang berlaku, dilukis untuk halaman ini.`,
+calcH:`Cuba sendiri: kalkulator pemulihan kerugian`,
+calcIntro:`Kerugian dan keuntungan tidak sama. Selepas rugi besar, anda memerlukan untung yang jauh lebih besar hanya untuk kembali ke tempat asal.`,
+calc:{loss:`Jika anda rugi`,need:`Untung yang diperlukan untuk pulih`,left:`Baki daripada {amt}`,lossBar:`Rugi`,needBar:`Untung diperlukan`},
+calcNote:`Formulanya: selepas rugi L%, anda memerlukan L ÷ (100 − L) × 100% untuk pulih. Rugi 50%, anda memerlukan +100%. Modal permulaan mengikut makmal pengkompaunan di atas.`},
+s7:{h:`Kesilapan yang tidak dilihat sesiapa`,
+p:[`Buffett membahagikan kesilapan kepada dua jenis. Kesilapan perbuatan (commission) ialah melakukan sesuatu yang salah, seperti membeli benda yang salah. Kesilapan peninggalan (omission) ialah tidak melakukan sesuatu yang sepatutnya dilakukan. Jenis pertama muncul dalam penyata anda. Jenis kedua tidak muncul di mana-mana.`,
+`Dia berkata kesilapan terbesarnya ialah peninggalan: perkara yang difahaminya tetapi tetap tidak dibeli. Dia menyebut saham penjagaan kesihatan sekitar zaman pelan kesihatan Clinton, dan Fannie Mae pada pertengahan 1980-an. Untuk kesilapan perbuatan, dia menyebut saham keutamaan US Air.`],
+comH:`Perbuatan: boleh dilihat`, com:[`Beli benda yang salah`,`Bayar terlalu mahal`,`Nampak dalam akaun anda`],
+omiH:`Peninggalan: tidak kelihatan`, omi:[`Faham, tetapi tidak bertindak`,`Pertumbuhan yang tidak pernah anda dapat`,`Tidak nampak di mana-mana`],
+p2:[`Ini bukan alasan untuk membeli semua benda. Maksudnya, apabila anda sudah membuat kerja rumah, faham perkara itu dan harganya betul, berdiam diri juga satu keputusan. Kadang-kadang itulah keputusan yang paling mahal. Sabar ialah menunggu peluang yang betul. Lumpuh ialah tidak bertindak apabila peluang itu sudah di depan mata.`]},
+s8:{h:`Enam soalan sebelum anda membeli apa-apa`,
+intro:`Buffett tidak menggunakan slaid. Saya himpunkan enam soalan ini daripada apa yang disebutnya sepanjang syarahan. Jika ada jawapan "tidak", berhenti, atau kembali belajar dahulu.`,
+start:`Satu idea`,
+gates:[`Adakah saya faham perniagaan ini?`,`Adakah ia ada "parit" yang tahan lama?`,`Adakah ia menjana pulangan yang baik atas modalnya?`,`Adakah saya percaya kepada orang yang menguruskannya?`,`Adakah harganya munasabah?`,`Jika saya silap, bolehkah saya bertahan?`],
+no:`Tidak → berhenti, atau belajar lagi`, yes:`Ya`,
+end:`Beli, kemudian terus pantau perniagaannya, bukan harga hariannya`,
+p2:[`Tentang kepelbagaian, dia memberi dua jawapan. Kebanyakan orang yang tidak mahu mengkaji perniagaan patut memiliki dana indeks sahaja. Bagi yang benar-benar memahami perniagaan, katanya, kira-kira enam perniagaan yang baik sudah memadai. Menambah lebih daripada itu biasanya menurunkan purata.`]},
+s9:{h:`Gunakannya dalam hidup`,
+p:[`Soalan terakhir ialah bagaimana untuk hidup lebih bahagia. Jawapannya hampir tiada kaitan dengan wang. Buat kerja yang anda suka. Bekerja dengan orang yang anda suka dan kagumi. Katanya, tidak masuk akal terus mengambil kerja yang anda tidak suka hanya kerana ia nampak cantik dalam resume.`,
+`Dia juga berkata dia tidak akan berkahwin kerana wang. Dan dia bercakap tentang nasib. Dia menyebut apa yang dipanggilnya "loteri rahim": bayangkan anda perlu memilih tempat lahir sebelum tahu negara atau keluarga mana yang akan anda dapat. Dia bertuah, katanya, kerana lahir di Amerika dengan kebolehan yang dibayar mahal oleh pasaran.`],
+capH:`Empat jenis modal yang boleh anda bina`,
+caps:[[`Ilmu`,`Apa yang anda faham, dan di mana bulatan anda berakhir.`],[`Kepercayaan`,`Apa yang orang kata tentang anda ketika anda tiada.`],[`Wang`,`Simpanan dan aset yang terus bekerja ketika anda berehat.`],[`Peribadi`,`Tabiat dalam bahagian 2, diamalkan setiap hari.`]],
+capCap:`Rangka saya sendiri, dibina daripada idea-ideanya.`},
+own:{h:`Apa yang saya ambil, sebagai affiliate di Malaysia dan Indonesia`,
+note:`Yang berikut ialah analisis saya sendiri, bukan penemuan daripada sumber.`,
+cards:[
+[`Paylater ialah LTCM versi kecil`,`Beli sekarang bayar kemudian, kad kredit dan pinjaman dalam talian (pinjol di Indonesia) berfungsi seperti hutang leveraj. Anda dapat barang hari ini dan bayar kemudian, dengan caj jika ada yang tidak kena. Peraturan LTCM Buffett sesuai di sini: jangan pertaruhkan wang sewa rumah atau yuran sekolah untuk benda yang anda tidak perlukan.`],
+[`Produk murah ialah puntung cerut`,`Produk murah dengan komisen besar mungkin memberi untung sekali. Jika ia rosak, pembeli ingat muka saya, bukan jenamanya. Produk bagus yang orang beli lagi akan terus memberi pulangan, jadi masa bekerja untuk saya. Saya lebih rela untung sedikit setiap jualan untuk barang yang saya sanggup cadangkan dua kali.`],
+[`Bulatan saya ialah apa yang pernah saya guna`,`Jika saya belum cuba, saya berada di luar bulatan. Penjagaan kulit yang saya guna setiap hari, ya. Aplikasi pelaburan yang saya tidak faham, tidak, walaupun komisennya besar. "Yang ini saya tidak tahu" ialah jawapan yang wajar.`],
+[`Pengikut bukan "parit" saya`,`Jumlah pengikut yang besar boleh menyusut dengan satu perubahan algoritma. "Parit" sebenar ialah orang yang kembali kerana cadangan saya yang lepas memang betul.`],
+[`Kesilapan peninggalan saya membosankan`,`Simpanan yang tidak saya mulakan, kursus yang asyik ditangguhkan, tabiat untuk "bulan depan". Semua ini tidak muncul sebagai kerugian. Ia muncul kemudian sebagai pilihan yang saya tidak ada.`],
+[`Main permainan 10% setahun sekali`,`Tulis dua senarai itu. Pilih satu tabiat di sebelah "beli" untuk dibina dan satu di sebelah "short" untuk ditinggalkan. Itu sahaja. Kecil, tetapi lama-lama ia bertambah.`]]},
+check:{h:`Simpan ini: semakan harian`,
+items:[`Adakah saya menepati janji hari ini, walaupun perkara kecil?`,`Adakah saya mengamalkan satu tabiat daripada senarai "beli" saya?`,`Adakah saya kekal dalam perkara yang saya faham?`,`Adakah saya meluangkan masa dengan orang yang saya kagumi?`,`Adakah saya melaburkan masa atau wang dalam sesuatu yang berkembang?`,`Adakah saya mengelak daripada mempertaruhkan apa yang saya perlukan untuk apa yang saya tidak perlukan?`,`Adakah saya membuat keputusan dengan tenang, bukan kerana takut atau teruja?`,`Adakah ada sesuatu yang saya faham tetapi asyik ditangguhkan?`],
+reset:`Kosongkan tanda`, saved:`Tanda disimpan dalam pelayar ini sahaja.`},
+cav:{h:`Sila ambil perhatian`, items:[
+[`Bukan nasihat kewangan.`,`Ini nota pembelajaran. Tiada apa-apa di sini menyuruh anda membeli atau menjual apa-apa. Berbincanglah dengan penasihat berlesen sebelum membuat keputusan kewangan yang besar.`],
+[`Diolah semula dan dipermudah.`,`Isi syarahan Buffett diringkaskan dengan kata-kata saya sendiri daripada transkrip awam. Hanya dua baris pendek dipetik, dan dalam versi ini kedua-duanya ialah terjemahan saya. Syarahan penuhnya panjang, jadi baca atau tonton untuk gambaran penuh.`],
+[`Bebas.`,`Halaman ini tidak berkaitan dengan, tidak disokong oleh dan tidak mempunyai hubungan dengan Warren Buffett, Berkshire Hathaway atau University of Florida. Nama syarikat disebut hanya kerana ia timbul dalam syarahan.`],
+[`Rajah saya, bukan slaid beliau.`,`Rajah, enam soalan dan kalkulator ialah ilustrasi saya sendiri tentang idea-ideanya. Keputusan kalkulator mengandaikan pulangan tetap setiap tahun tanpa cukai, yuran atau inflasi.`],
+[`Pandangan peribadi.`,`Pandangan di sini ialah pandangan saya sendiri dan tidak mewakili mana-mana organisasi.`],
+[`Privasi.`,`Kalkulator berjalan dalam pelayar anda sahaja. Tanda senarai semak kekal dalam pelayar ini pada peranti ini, dan tiada apa-apa dihantar kepada saya atau sesiapa. Halaman ini memuatkan fon daripada Google Fonts. Ini selari dengan semangat Akta Perlindungan Data Peribadi 2010 (PDPA) Malaysia dan Undang-Undang Pelindungan Data Pribadi Indonesia (UU PDP, UU No. 27 Tahun 2022).`],
+[`Dibantu AI.`,`Kajian dan penulisan dibantu oleh alat AI. Fakta disemak dengan sumber yang disenaraikan di bawah.`]]},
+srcH:`Sumber dan penghargaan`,
+srcIntro:`Semua idea dalam syarahan ini milik Warren Buffett. Terima kasih kepada University of Florida dan Graham-Buffett Teaching Endowment yang menganjurkannya, dan kepada mereka yang menyalin serta berkongsi transkripnya.`,
+bio:`Reka Amorra menulis ringkasan kajian dan nota pembelajaran pendek tentang pemasaran affiliate, asas kewangan dan kehidupan pencipta kandungan untuk Malaysia dan Indonesia.`,
+copy:`© 2026 Reka Amorra, Siri Belajar`
+},
+
+/* ===================== BAHASA INDONESIA ===================== */
+id:{
+loc:"id-ID", html:"id", cur:"IDR",
+kicker:`Seri Belajar · 001`,
+title:`Kalau kamu bisa membeli 10% penghasilan seumur hidup seseorang, apakah kamu akan memilih dirimu sendiri?`,
+sub:`Kuliah Warren Buffett di University of Florida tahun 1998, dengan bahasa sederhana, diagram, dan dua kalkulator.`,
+by:`Oleh Reka Amorra · 3 Des 2026 · 12 menit baca`,
+comment:`Komentar di LinkedIn`,
+tldrH:`Ringkasnya`,
+tldr:[
+`Pada <b>15 Oktober 1998</b>, Warren Buffett berbicara di depan mahasiswa bisnis University of Florida. Pidatonya singkat, lalu lebih dari satu jam tanya jawab.`,
+`Permainan pembukanya: kalau kamu bisa memiliki <b>10% penghasilan seumur hidup satu teman sekelas</b>, siapa yang kamu pilih? Bukan yang paling pintar. Yang punya integritas dan kebiasaan baik.`,
+`Soal uang: <b>waktu membantu bisnis yang hebat dan merugikan bisnis yang buruk</b>, sekalipun dibeli murah. Dan jangan pernah mempertaruhkan yang kamu butuhkan demi sesuatu yang tidak kamu butuhkan.`,
+`Di bawah: ide-ide utamanya beserta penjelasan, dua kalkulator untuk dicoba, dan catatan saya sendiri soal memakainya sebagai affiliate di Malaysia dan Indonesia.`],
+intro:[
+`Awalnya saya melihat kuliah ini lewat klip pendek. Lalu saya baca transkrip lengkapnya, dan ternyata klip itu cuma potongan kecil. Bagian lainnya justru lebih bagus.`,
+`Sedikit konteks. Saat itu Oktober 1998. Beberapa minggu sebelumnya, hedge fund terkenal di Amerika bernama Long-Term Capital Management hampir runtuh. Demam dot-com sedang memanas. Kawasan kita sendiri sedang di tengah krisis keuangan Asia. Buffett berumur 68 tahun, dan dia bicara ke mahasiswa seperti om yang kebetulan jago sekali berhitung.`,
+`Ini kuliah pertama dari satu seri yang didanai Graham-Buffett Teaching Endowment, yang dibentuk tahun 1997 lewat sumbangan US$1 juta dari Mason Hawkins, lulusan kampus itu tahun 1970. Saya mengikuti urutan Buffett sebisa mungkin, dan menambahkan penjelasan yang biasanya hilang di klip pendek.`],
+tiles:[[`15 Okt 1998`,`Tanggal kuliah dan tanya jawab`],[`3`,`Kualitas yang dicari saat merekrut: integritas, kecerdasan, energi`],[`1%`,`Biaya Berkshire meminjam yen untuk 10 tahun, pada 1998`],[`US$3,6 miliar`,`Disuntikkan 14 perusahaan untuk menyelamatkan LTCM, Sept 1998`]],
+tileNote:`Sumber: transkrip kuliah dan Federal Reserve History. Daftar lengkap ada di akhir.`,
+s1:{h:`Maukah kamu membeli 10% dirimu sendiri?`,
+p:[`Buffett membuka dengan sebuah permainan. Bayangkan kamu boleh membeli 10% penghasilan satu teman sekelas seumur hidupnya. Kamu tidak boleh memilih seseorang karena ayahnya kaya. Kamu harus menilai orangnya.`,
+`Lalu bagian kedua. Kamu juga harus "short" satu teman sekelas. Artinya, kamu membayar 10% dari berapa pun yang dia hasilkan. Siapa yang kamu pilih untuk itu?`,
+`Jarang orang memilih yang nilainya paling tinggi. Mereka memilih yang jujur, murah hati, menepati janji, dan mau memberi kredit ke orang lain. Lalu mereka "short" yang serakah, suka pamer, atau suka ambil jalan pintas.`,
+`Maksudnya sederhana. Semua orang di ruangan itu sudah punya otak dan tenaga, kalau tidak mereka tidak akan ada di sana. Yang membedakan mereka adalah karakter, dan karakter sebagian besar adalah pilihan.`],
+buyH:`Beli 10% dari`, buy:[`Jujur`,`Murah hati`,`Menepati janji`,`Memberi kredit ke orang lain`,`Enak diajak kerja sama`,`Mau mengakui salah`],
+shortH:`Jual short`, short:[`Serakah`,`Suka pamer`,`Tidak jujur`,`Suka ambil jalan pintas`,`Mengakui hasil kerja orang lain`,`Tidak bisa diandalkan`],
+listNote:`Jawaban yang umum dalam latihan ini. Daftarmu bisa saja berbeda.`,
+iieH:`Integritas, kecerdasan, energi`, tags:[`Integritas`,`Kecerdasan`,`Energi`], iieCap:`Tanpa yang pertama, dua lainnya jadi risiko.`,
+iie:[`Buffett meminjam ide ini dari Pete Kiewit, pengusaha di Omaha yang merekrut orang berdasarkan tiga hal: integritas, kecerdasan, dan energi. Kalau seseorang tidak punya yang pertama, dua lainnya bisa merugikanmu. Orang pintar dan rajin tanpa integritas bisa membuat banyak kerusakan, dan cepat.`,
+`Ini juga alasan permainan 10% itu jalan. Sepanjang karier, integritaslah yang membuat kecerdasan dan energi benar-benar membuahkan hasil.`]},
+s2:{h:`Kebiasaan terasa ringan, sampai jadi berat`,
+p:[`Buffett bilang kualitas di kedua daftar itu sebagian besar adalah kebiasaan. Tidak ada orang yang lahir sudah murah hati atau tidak jujur. Pola itu terbentuk karena diulang-ulang, dan bisa juga ditinggalkan.`,
+`Masalahnya ada di waktu. Di umur 20, kebiasaan masih gampang diubah. Setelah itu jauh lebih susah. Dia bilang dia kenal orang seumurannya, bahkan yang 20 tahun lebih muda, yang terjebak dalam pola yang merusak diri mereka sendiri.`,
+`Tipsnya: tulis. Taruh kualitas yang kamu kagumi di satu sisi kertas, dan yang membuatmu tidak suka di sisi lainnya. Gurunya, Ben Graham, melakukan hal yang mirip waktu remaja. Dia memperhatikan orang-orang yang dia kagumi dan berusaha meniru kebiasaan baik mereka.`],
+chain:[`Tindakan kecil yang diulang`,`Kebiasaan`,`Karakter`,`Reputasi, dan hidup yang mengikutinya`],
+chainCap:`Gambaran ide, bukan data.`,
+p2:[`Semua ini tidak butuh uang, mungkin karena itu dia menaruhnya di awal. Mahasiswa yang belum punya tabungan pun sudah bisa mulai "membeli" 10% yang tepat.`]},
+s3:{h:`Waktu adalah teman bagi bisnis yang hebat`,
+p:[`Buffett memulai kariernya dengan membeli apa yang dia sebut "puntung cerutu": saham yang sangat murah dari bisnis yang buruk. Seperti puntung cerutu di jalan, masih ada satu isapan terakhir, dan isapan itu gratis. Dia bercerita tentang perusahaan kincir angin yang dia beli dengan cara ini. Untungnya cuma sekali, setelah itu tidak ada lagi.`,
+`Lama-lama dia belajar bahwa harga murah tidak bisa menyelamatkan bisnis yang buruk. Kalau bisnis itu menghasilkan imbal hasil kecil dari modalnya, setiap tahun kamu memegangnya justru merugikanmu. Bisnis yang hebat kebalikannya. Ia menghasilkan untung yang baik, menanamkan kembali labanya dengan baik, dan setiap tahun membuat tahun berikutnya lebih mudah.`],
+quote:`Waktu adalah teman bagi bisnis yang hebat`, quoteBy:`Warren Buffett, University of Florida, 15 Oktober 1998 (terjemahan saya)`,
+p2:[`Lanjutan kalimatnya mengatakan hal yang sama secara terbalik: waktu adalah musuh bagi bisnis yang buruk.`,
+`Contoh favoritnya adalah See's Candies, perusahaan cokelat milik Berkshire. Pelanggan sangat suka mereknya, jadi See's bisa menaikkan harga sedikit setiap tahun tanpa butuh banyak modal baru. Itulah yang dia maksud dengan "parit": sesuatu yang menjauhkan pesaing, seperti parit yang mengelilingi benteng. Dia juga bilang parit Coca-Cola makin lebar, karena orang di seluruh dunia mengaitkan minuman itu dengan momen bahagia.`],
+cmpA:`Puntung cerutu`, cmpB:`Bisnis hebat`,
+rows:[[`Yang menarik`,`Harga murah`,`Ekonomi yang kuat dan tahan lama`],[`Imbal hasil atas modal`,`Rendah`,`Tinggi, dan bertahan`],[`Laba`,`Tidak ada tempat bagus untuk diinvestasikan lagi`,`Diinvestasikan kembali dengan baik`],[`Efek waktu`,`Merugikanmu`,`Menguntungkanmu`]],
+labH:`Coba sendiri: lab bunga berbunga`,
+labIntro:`Modal awal sama, dua imbal hasil tahunan yang berbeda. Geser slider-nya dan lihat seberapa jauh jarak kedua garis di ujungnya.`,
+lab:{amount:`Modal awal`,cur:`Mata uang`,years:`Tahun`,low:`Imbal hasil lebih rendah`,high:`Imbal hasil lebih tinggi`,perYear:`% per tahun`,lowOut:`Dengan imbal hasil lebih rendah`,highOut:`Dengan imbal hasil lebih tinggi`,ratio:`Imbal hasil lebih tinggi berakhir {x}× lebih banyak.`,yr:`Tahun`,chart:`Pertumbuhan modal awal pada dua imbal hasil tahunan`},
+labNote:`Hanya ilustrasi. Asumsinya: imbal hasil sama setiap tahun, semua keuntungan diinvestasikan kembali, tanpa pajak, biaya, atau inflasi. Imbal hasil sebenarnya naik turun, dan bisa negatif.`},
+s4:{h:`Pinjaman murah tidak memperbaiki bisnis yang lemah`,
+p:[`Seorang mahasiswa bertanya soal Jepang. Buffett bilang dia bukan orang makro, tapi dia menyadari sesuatu yang aneh. Berkshire bisa meminjam yen selama 10 tahun dengan bunga sekitar 1%. Jadi investasi apa pun dalam yen yang menghasilkan lebih dari 1% adalah untung.`,
+`Supaya tidak kena risiko kurs, dia harus membeli sesuatu dalam yen: properti Jepang atau perusahaan Jepang. Dia sudah mencari, dan tidak menemukan apa-apa. Perusahaan Jepang saat itu menghasilkan imbal hasil ekuitas yang rendah, sekitar 4 sampai 6%. Pinjaman murah tidak banyak membantu kalau bisnis yang bisa dibeli hasilnya sekecil itu.`,
+`Pelajarannya berlaku di mana saja. Bunga rendah tidak mengubah bisnis yang lemah jadi bagus. Bunga rendah hanya membuat kelemahan itu lebih murah untuk ditanggung, untuk sementara.`],
+then:`Meminjam yen memang murah, tapi dia tidak menemukan apa pun di Jepang yang layak dibeli.`,
+now:`Berkshire mengumumkan sudah membeli sedikit di atas 5% saham lima perusahaan dagang besar Jepang: Itochu, Marubeni, Mitsubishi, Mitsui, dan Sumitomo. Berkshire juga punya obligasi yen beredar sebesar ¥625,5 miliar, jadi eksposurnya terhadap kurs yen-dolar kecil.`,
+p2:[`Pinjam dalam yen, beli bisnis bagus dalam yen. Itu ide tahun 1998, dijalankan 22 tahun kemudian, begitu dia akhirnya menemukan bisnis yang dia suka dengan harga yang pas.`]},
+s5:{h:`Kenali batas lingkaranmu`,
+p:[`Buffett bilang dia hanya membeli bisnis yang dia pahami, yang kira-kira bisa dia tebak kondisinya sepuluh tahun lagi. Permen karet, ya. Dia tidak membeli Microsoft. Bukan karena perusahaannya jelek, katanya, tapi karena dia tidak cukup memahaminya.`,
+`Dia menyebut ini lingkaran kompetensi (circle of competence). Besar kecilnya lingkaran tidak terlalu penting. Yang penting, kamu tahu di mana batasnya. Di dalam lingkaran, kamu bisa menilai. Di luar lingkaran, sebenarnya kamu menebak, walaupun rasanya seperti tahu.`],
+circ:{out:`Di luar: menebak`,mid:`Zona belajar`,in1:`Di dalam:`,in2:`kamu paham`},
+circCap:`Gambaran ide.`,
+p2:[`Waktu ditanya soal perusahaan listrik, dia bilang perubahan aturan membuat sulit melihat siapa yang akan untung, jadi dia memilih lewat. Berani bilang "yang ini saya tidak tahu" adalah bagian dari caranya.`,
+`Untuk memperluas lingkaran, dia menyebut pendekatan "scuttlebutt", istilah yang dipopulerkan investor Phil Fisher: ngobrol dengan pelanggan, pemasok, dan pesaing, lalu tanyakan siapa yang terbaik dan kenapa.`]},
+s6:{h:`Jangan pertaruhkan yang kamu butuhkan demi yang tidak kamu butuhkan`,
+p:[`Kuliah ini terjadi beberapa minggu setelah Long-Term Capital Management (LTCM) hampir runtuh. Dana itu dikelola oleh sebagian orang paling cerdas di dunia keuangan, termasuk dua peraih Nobel. Buffett kenal banyak dari mereka dan bilang mereka bukan orang jahat.`,
+`Satu kelompok yang dipimpin Buffett bahkan sempat menawar untuk membeli dana itu. Fortune memperkirakan tawarannya sekitar US$4 miliar. Tawaran itu tidak jadi. Pada 23 September 1998, 14 bank dan perusahaan sekuritas menyuntikkan US$3,6 miliar sebagai gantinya, dalam kesepakatan yang difasilitasi bank sentral AS tanpa meminjamkan dananya sendiri.`,
+`Menurutnya, penyebabnya sederhana. Mereka berutang terlalu banyak dan terlalu percaya pada model matematika. Modelnya bilang kerugian sebesar itu hampir mustahil. Lalu kejadian juga. Demi uang yang tidak mereka butuhkan, katanya,`],
+quote:`mereka mempertaruhkan apa yang mereka punya dan memang butuhkan`, quoteBy:`Warren Buffett soal LTCM, 15 Oktober 1998 (terjemahan saya)`,
+p2:[`Dia menyebut satu judul buku yang dia suka: <i>You Only Have to Get Rich Once</i> (Cukup kaya sekali saja), karya Walter Gutman. Kalau kamu sudah punya US$110 juta, naik ke US$120 juta tidak mengubah apa pun dalam hidupmu. Kehilangan semuanya justru mengubah segalanya. Jadi tidak ada tambahan untung yang sepadan dengan peluang bangkrut, sekecil apa pun.`,
+`Karena alasan yang sama, Berkshire menghindari utang besar. Orang yang tidak berutang bisa salah untuk sementara dan tetap berdiri.`],
+chain:[`Orang sangat pintar, model yang sangat yakin`,`Banyak uang pinjaman`,`Pasar bergerak dengan cara yang menurut model hampir mustahil`,`Pemberi pinjaman minta uangnya kembali, aset dijual di harga jelek`,`Hampir runtuh, lalu diselamatkan`],
+chainCap:`Gambaran sederhana dari apa yang terjadi, digambar untuk halaman ini.`,
+calcH:`Coba sendiri: kalkulator pemulihan rugi`,
+calcIntro:`Rugi dan untung tidak seimbang. Setelah rugi besar, kamu butuh untung yang jauh lebih besar hanya untuk kembali ke titik awal.`,
+calc:{loss:`Kalau kamu rugi`,need:`Untung yang dibutuhkan untuk pulih`,left:`Sisa dari {amt}`,lossBar:`Rugi`,needBar:`Untung dibutuhkan`},
+calcNote:`Rumusnya: setelah rugi L%, kamu butuh L ÷ (100 − L) × 100% untuk pulih. Rugi 50%, kamu butuh +100%. Modal awal mengikuti lab bunga berbunga di atas.`},
+s7:{h:`Kesalahan yang tidak dilihat siapa pun`,
+p:[`Buffett membagi kesalahan jadi dua jenis. Kesalahan karena berbuat (commission) adalah melakukan hal yang salah, misalnya membeli barang yang salah. Kesalahan karena tidak berbuat (omission) adalah tidak melakukan sesuatu yang seharusnya dilakukan. Jenis pertama muncul di laporan rekeningmu. Jenis kedua tidak pernah muncul di mana pun.`,
+`Dia bilang kesalahan terbesarnya adalah jenis kedua: hal-hal yang dia pahami tapi tetap tidak dia beli. Dia menyebut saham kesehatan sekitar masa rencana kesehatan Clinton, dan Fannie Mae di pertengahan 1980-an. Untuk kesalahan karena berbuat, dia menyebut saham preferen US Air.`],
+comH:`Berbuat: kelihatan`, com:[`Membeli yang salah`,`Membayar terlalu mahal`,`Kelihatan di rekeningmu`],
+omiH:`Tidak berbuat: tidak kelihatan`, omi:[`Paham, tapi tidak bertindak`,`Pertumbuhan yang tidak pernah kamu dapat`,`Tidak kelihatan di mana pun`],
+p2:[`Ini bukan alasan untuk membeli semuanya. Maksudnya, kalau kamu sudah mengerjakan PR-mu, paham betul, dan harganya pas, diam saja juga sebuah keputusan. Kadang justru keputusan yang paling mahal. Sabar itu menunggu kesempatan yang tepat. Lumpuh itu tidak bertindak saat kesempatan sudah di depan mata.`]},
+s8:{h:`Enam pertanyaan sebelum membeli apa pun`,
+intro:`Buffett tidak memakai slide. Enam pertanyaan ini saya susun dari apa yang dia sampaikan sepanjang kuliah. Kalau ada jawaban "tidak", berhenti, atau kembali belajar dulu.`,
+start:`Sebuah ide`,
+gates:[`Apakah saya paham bisnis ini?`,`Apakah bisnis ini punya "parit" yang tahan lama?`,`Apakah imbal hasil atas modalnya bagus?`,`Apakah saya percaya pada orang yang menjalankannya?`,`Apakah harganya masuk akal?`,`Kalau saya salah, apakah saya masih bisa bertahan?`],
+no:`Tidak → berhenti, atau belajar lagi`, yes:`Ya`,
+end:`Beli, lalu terus pantau bisnisnya, bukan harga hariannya`,
+p2:[`Soal diversifikasi, dia memberi dua jawaban. Kebanyakan orang yang tidak mau mempelajari bisnis cukup memegang reksa dana indeks. Bagi yang benar-benar paham bisnis, katanya, sekitar enam bisnis bagus sudah cukup. Menambah lebih dari itu biasanya malah menurunkan rata-rata.`]},
+s9:{h:`Terapkan dalam hidup`,
+p:[`Pertanyaan terakhir adalah bagaimana hidup lebih bahagia. Jawabannya hampir tidak ada hubungannya dengan uang. Kerjakan hal yang kamu suka. Bekerjalah dengan orang yang kamu suka dan kagumi. Katanya, tidak masuk akal terus mengambil pekerjaan yang tidak kamu sukai hanya karena kelihatan bagus di CV.`,
+`Dia juga bilang dia tidak akan menikah demi uang. Lalu dia bicara soal keberuntungan. Dia menyebut apa yang dia namai "lotre rahim": bayangkan kamu harus memilih tempat lahir sebelum tahu negara atau keluarga mana yang akan kamu dapat. Dia beruntung, katanya, lahir di Amerika dengan keahlian yang dibayar mahal oleh pasar.`],
+capH:`Empat jenis modal yang bisa kamu bangun`,
+caps:[[`Ilmu`,`Apa yang kamu pahami, dan di mana lingkaranmu berakhir.`],[`Kepercayaan`,`Apa yang orang bilang tentangmu saat kamu tidak ada.`],[`Uang`,`Tabungan dan aset yang tetap bekerja saat kamu istirahat.`],[`Karakter`,`Kebiasaan di bagian 2, dijalankan setiap hari.`]],
+capCap:`Kerangka saya sendiri, disusun dari ide-idenya.`},
+own:{h:`Yang saya ambil, sebagai affiliate di Malaysia dan Indonesia`,
+note:`Berikut ini analisis saya sendiri, bukan temuan dari sumber.`,
+cards:[
+[`Paylater itu LTCM versi kecil`,`Paylater, kartu kredit, dan pinjol bekerja seperti utang dengan leverage. Barangnya kamu dapat hari ini, bayarnya nanti, plus denda kalau ada yang meleset. Aturan LTCM Buffett pas di sini: jangan pertaruhkan uang kontrakan atau uang sekolah demi barang yang tidak kamu butuhkan.`],
+[`Produk murah itu puntung cerutu`,`Produk murah dengan komisi besar mungkin untung sekali. Kalau rusak, pembeli ingat muka saya, bukan mereknya. Produk bagus yang dibeli ulang terus memberi hasil, jadi waktu bekerja untuk saya. Saya lebih pilih untung sedikit per penjualan untuk barang yang saya berani rekomendasikan dua kali.`],
+[`Lingkaran saya adalah yang pernah saya pakai`,`Kalau belum saya coba, berarti saya di luar lingkaran. Skincare yang saya pakai tiap hari, ya. Aplikasi investasi yang tidak saya pahami, tidak, walaupun komisinya besar. "Yang ini saya tidak tahu" itu jawaban yang wajar kok.`],
+[`Followers bukan "parit"`,`Jumlah followers yang besar bisa menyusut gara-gara satu perubahan algoritma. "Parit" yang sebenarnya adalah orang yang balik lagi karena rekomendasi saya sebelumnya memang benar.`],
+[`Kesalahan "tidak berbuat" saya membosankan`,`Tabungan yang tidak saya mulai, kursus yang terus ditunda, kebiasaan untuk "bulan depan". Semua itu tidak muncul sebagai kerugian. Munculnya belakangan, sebagai pilihan yang tidak saya punya.`],
+[`Main permainan 10% setahun sekali`,`Tulis dua daftar itu. Pilih satu kebiasaan di sisi "beli" untuk dibangun dan satu di sisi "short" untuk ditinggalkan. Sudah, itu saja. Kecil, tapi lama-lama bertambah.`]]},
+check:{h:`Simpan ini: cek harian`,
+items:[`Apakah hari ini saya menepati janji, termasuk yang kecil?`,`Apakah saya melatih satu kebiasaan dari daftar "beli" saya?`,`Apakah saya tetap di dalam hal yang saya pahami?`,`Apakah saya meluangkan waktu dengan orang yang saya kagumi?`,`Apakah saya menaruh waktu atau uang di sesuatu yang bertumbuh?`,`Apakah saya menghindari mempertaruhkan yang saya butuhkan demi yang tidak saya butuhkan?`,`Apakah saya memutuskan dengan tenang, bukan karena takut atau terlalu semangat?`,`Adakah sesuatu yang saya pahami tapi terus saya tunda?`],
+reset:`Hapus centang`, saved:`Centang hanya disimpan di browser ini.`},
+cav:{h:`Mohon diperhatikan`, items:[
+[`Bukan saran keuangan.`,`Ini catatan belajar. Tidak ada di sini yang menyuruhmu membeli atau menjual apa pun. Bicaralah dengan penasihat berizin sebelum mengambil keputusan keuangan yang besar.`],
+[`Disarikan dan disederhanakan.`,`Isi kuliah Buffett saya ringkas dengan kata-kata sendiri dari transkrip publik. Hanya dua kalimat pendek yang dikutip, dan di versi ini keduanya adalah terjemahan saya. Kuliah lengkapnya panjang, jadi baca atau tonton untuk gambaran utuh.`],
+[`Independen.`,`Halaman ini tidak berafiliasi dengan, tidak didukung oleh, dan tidak terhubung dengan Warren Buffett, Berkshire Hathaway, atau University of Florida. Nama perusahaan disebut hanya karena muncul dalam kuliah.`],
+[`Diagram saya, bukan slide beliau.`,`Diagram, enam pertanyaan, dan kalkulator adalah ilustrasi saya sendiri dari ide-idenya. Hasil kalkulator memakai asumsi imbal hasil tetap setiap tahun tanpa pajak, biaya, atau inflasi.`],
+[`Pandangan pribadi.`,`Pandangan di sini adalah pandangan saya sendiri dan tidak mewakili organisasi mana pun.`],
+[`Privasi.`,`Kalkulator hanya berjalan di browser-mu. Centang daftar cek tetap di browser ini di perangkat ini, dan tidak ada yang dikirim ke saya atau siapa pun. Halaman ini memuat font dari Google Fonts. Ini sejalan dengan semangat Undang-Undang Pelindungan Data Pribadi Indonesia (UU PDP, UU No. 27 Tahun 2022) dan Personal Data Protection Act 2010 (PDPA) Malaysia.`],
+[`Dibantu AI.`,`Riset dan penulisan dibantu alat AI. Fakta dicek dengan sumber yang tercantum di bawah.`]]},
+srcH:`Sumber dan penghargaan`,
+srcIntro:`Semua ide dalam kuliah ini milik Warren Buffett. Terima kasih kepada University of Florida dan Graham-Buffett Teaching Endowment sebagai penyelenggara, dan kepada orang-orang yang menyalin serta membagikan transkripnya.`,
+bio:`Reka Amorra menulis ringkasan riset dan catatan belajar pendek tentang pemasaran affiliate, dasar keuangan, dan kehidupan kreator untuk Indonesia dan Malaysia.`,
+copy:`© 2026 Reka Amorra, Seri Belajar`
+},
+
+/* ===================== 中文 ===================== */
+zh:{
+loc:"zh-Hans-MY", html:"zh-Hans", cur:"MYR",
+kicker:`学习系列 · 001`,
+title:`如果你能买下某个人一生收入的10%，你会选自己吗？`,
+sub:`用简单的话讲解沃伦·巴菲特1998年在佛罗里达大学的演讲，附图解和两个计算器。`,
+by:`Reka Amorra 著 · 2026年12月3日 · 阅读约12分钟`,
+comment:`在 LinkedIn 留言`,
+tldrH:`要点`,
+tldr:[
+`<b>1998年10月15日</b>，沃伦·巴菲特在佛罗里达大学给商学院学生演讲。先是简短的讲话，然后是一个多小时的问答。`,
+`他开场的小游戏：如果你可以拥有<b>某位同学一生收入的10%</b>，你会选谁？不是最聪明的那个，而是正直、有好习惯的那个。`,
+`关于钱：<b>时间是好生意的朋友，是烂生意的敌人</b>，就算买得便宜也一样。还有，永远不要拿你需要的东西去冒险，换你不需要的东西。`,
+`下面是他的主要观点和讲解、两个可以动手试的计算器，以及我作为马来西亚和印尼联盟营销者的一些心得。`],
+intro:[
+`我最早是在一个短视频里看到这场演讲的。后来读了完整的文字稿，才发现短视频只截了很小一部分，其余的内容更精彩。`,
+`先交代一下背景。那是1998年10月。几个星期前，美国一家有名的对冲基金长期资本管理公司（LTCM）差点倒闭。互联网热潮正在升温。我们这边则正处在亚洲金融危机之中。巴菲特那年68岁，跟学生说话的样子，像一位刚好很会算账的长辈。`,
+`这是由 Graham-Buffett 教学基金资助的系列讲座中的第一场。该基金于1997年成立，来自1970届校友 Mason Hawkins 捐出的100万美元。我尽量按照巴菲特讲的顺序来写，并补上短视频里常被省略的解释。`],
+tiles:[[`1998.10.15`,`演讲和问答的日期`],[`3`,`他招人看重的三点：正直、聪明、精力`],[`1%`,`1998年 Berkshire 借10年期日元的成本`],[`36亿美元`,`1998年9月，14家机构出资拯救 LTCM`]],
+tileNote:`来源：演讲文字稿和 Federal Reserve History。完整列表见文末。`,
+s1:{h:`你愿意买下10%的自己吗？`,
+p:[`巴菲特用一个游戏开场。想象你可以买下某位同学一生收入的10%。你不能因为谁的爸爸有钱就选谁，你要看这个人本身。`,
+`然后是第二部分。你还必须做空一位同学，也就是说，他以后赚多少，你都要付他收入的10%。你会选谁？`,
+`很少有人会选成绩最好的那个。大家会选诚实、慷慨、守信用、愿意把功劳分给别人的人。而被做空的，往往是贪心、爱炫耀、喜欢走捷径的人。`,
+`他的意思很简单。能坐在那间教室里的人，都已经有脑子、有干劲，不然也进不来。真正拉开差距的是品格，而品格大部分是自己选的。`],
+buyH:`买入他的10%`, buy:[`诚实`,`慷慨`,`守信用`,`愿意把功劳分给别人`,`好相处、好合作`,`肯认错`],
+shortH:`做空`, short:[`贪心`,`爱炫耀`,`不诚实`,`爱走捷径`,`抢别人的功劳`,`靠不住`],
+listNote:`这个练习里常见的答案。你自己的清单可能不一样。`,
+iieH:`正直、聪明、精力`, tags:[`正直`,`聪明`,`精力`], iieCap:`缺了第一项，另外两项就成了风险。`,
+iie:[`这个说法是巴菲特从奥马哈的商人 Pete Kiewit 那里借来的。Kiewit 招人只看三点：正直、聪明和精力。如果一个人不正直，另外两项反而会害了你。一个聪明又勤快、却不正直的人，能造成很大的破坏，而且很快。`,
+`这也是10%游戏有用的原因。放在整个职业生涯里看，是正直让聪明和精力真正有回报。`]},
+s2:{h:`习惯一开始很轻，直到它变重`,
+p:[`巴菲特说，两张清单上的特质，大多是习惯。没有人天生就慷慨或不诚实。这些模式是一次次重复出来的，也可以被改掉。`,
+`关键在于时机。二十岁时，习惯很容易改；之后就难多了。他说，他认识一些和他同龄、甚至年轻二十岁的人，被自己有害的行为模式困住了。`,
+`他的建议是写下来。在纸的一边写你欣赏的特质，另一边写让你反感的特质。他的老师本杰明·格雷厄姆十几岁时就做过类似的事：观察自己欣赏的人，努力学习他们的好习惯。`],
+chain:[`一再重复的小行动`,`习惯`,`品格`,`名声，以及随之而来的人生`],
+chainCap:`概念示意，不是数据。`,
+p2:[`这些都不需要花钱，这大概就是他把它放在最前面的原因。一个还没有存款的学生，也已经可以开始"买入"对的那10%。`]},
+s3:{h:`时间是好生意的朋友`,
+p:[`巴菲特早年喜欢买他所说的"烟蒂股"：非常便宜、但生意很差的公司股票。就像路边捡到的烟蒂，还能免费抽最后一口。他讲到自己这样买过一家做风车的公司，赚了一次钱，之后就再也没有了。`,
+`后来他明白，便宜的价格救不了一门烂生意。如果一家公司用本钱赚得很少，你持有的每一年都在跟你作对。好生意正好相反：它赚得好，利润再投入也用得好，每一年都让下一年更容易。`],
+quote:`时间是好生意的朋友`, quoteBy:`沃伦·巴菲特，佛罗里达大学，1998年10月15日（本人翻译）`,
+p2:[`这句话的后半句反过来说的是同一件事：时间是烂生意的敌人。`,
+`他最爱举的例子是 Berkshire 旗下的巧克力公司 See's Candies。顾客很喜欢这个品牌，所以 See's 每年可以小幅涨价，又不需要投入多少新资金。这就是他说的"护城河"：像城堡外的护城河一样，把竞争对手挡在外面。他还说可口可乐的护城河越来越宽，因为世界各地的人都把这款饮料和开心的时刻联系在一起。`],
+cmpA:`烟蒂股`, cmpB:`好生意`,
+rows:[[`吸引你的地方`,`价格便宜`,`强大而持久的经营优势`],[`资本回报`,`低`,`高，而且能持续`],[`利润`,`没什么值得再投入的地方`,`再投入得很好`],[`时间的作用`,`对你不利`,`对你有利`]],
+labH:`动手试试：复利实验室`,
+labIntro:`同样的本金，两种不同的年回报率。拖动滑块，看看两条线最后会拉开多远。`,
+lab:{amount:`本金`,cur:`货币`,years:`年数`,low:`较低回报`,high:`较高回报`,perYear:`% / 年`,lowOut:`较低回报下`,highOut:`较高回报下`,ratio:`较高回报最后是较低回报的 {x} 倍。`,yr:`第几年`,chart:`本金在两种年回报率下的增长`},
+labNote:`仅为示意。假设每年回报相同、收益全部再投资，不计税费和通胀。真实回报有起有落，也可能是负数。`},
+s4:{h:`便宜的钱救不了弱的生意`,
+p:[`有学生问到日本。巴菲特说自己不是研究宏观的人，但他注意到一件怪事：Berkshire 可以用大约1%的利率在日本借10年期的日元。也就是说，任何回报超过1%的日元投资都是赚的。`,
+`为了避开汇率风险，他得买以日元计价的东西：日本的房地产或日本公司。他找过了，什么都没找到。当时日本公司的股本回报率很低，大约只有4%到6%。如果能买的生意本身赚得这么少，借钱再便宜也帮不了多少。`,
+`这个道理放到哪里都适用。低利率不会把弱的生意变成好生意，只会让你暂时用更低的成本背着这个弱点。`],
+then:`借日元很便宜，但他在日本找不到值得买的东西。`,
+now:`Berkshire 宣布已买入日本五大商社各略高于5%的股份：伊藤忠、丸红、三菱商事、三井物产和住友商事。Berkshire 当时还有6255亿日元的日元债券未偿还，所以受日元兑美元汇率的影响很小。`,
+p2:[`用日元借钱，买以日元计价的好生意。这正是1998年的思路，22年后才付诸行动，因为那时他终于找到了喜欢、价格又合适的生意。`]},
+s5:{h:`知道你的能力圈边界在哪里`,
+p:[`巴菲特说，他只买自己看得懂的生意，也就是大概能猜到十年后会是什么样子的生意。口香糖，可以。他没有买微软。他说不是因为微软不好，而是因为他看不够懂。`,
+`他把这叫做"能力圈"。圈子大小没那么重要，重要的是你知道边界在哪里。在圈内，你能做判断；在圈外，其实你是在猜，哪怕感觉自己懂。`],
+circ:{out:`圈外：在猜`,mid:`学习区`,in1:`圈内：`,in2:`你真的懂`},
+circCap:`概念示意。`,
+p2:[`有人问他电力公用事业怎么样，他说规则在变，很难看出谁会赚钱，所以他选择不碰。敢说"这个我不懂"，本身就是方法的一部分。`,
+`想扩大能力圈，他提到了"闲聊调查法"（scuttlebutt），这个说法因投资人 Phil Fisher 而出名：去和客户、供应商、竞争对手聊，问他们谁最好、为什么。`]},
+s6:{h:`不要拿你需要的，去冒险换你不需要的`,
+p:[`这场演讲就在长期资本管理公司（LTCM）差点倒闭的几个星期之后。这家基金由金融界最聪明的一批人管理，其中还有两位诺贝尔奖得主。巴菲特认识他们中的很多人，他说他们并不是坏人。`,
+`巴菲特牵头的一个团体甚至出价想买下这家基金，《财富》杂志估计出价约40亿美元，但没有谈成。1998年9月23日，改由14家银行和券商注资36亿美元。这笔交易由美联储协调促成，美联储本身没有出钱。`,
+`在他看来，问题出在很简单的地方：借了太多钱，又太相信数学模型。模型说，这么大的亏损几乎不可能发生，结果偏偏发生了。他说，为了赚他们根本不需要的钱，`],
+quote:`他们拿自己拥有、也真正需要的东西去冒险`, quoteBy:`沃伦·巴菲特谈 LTCM，1998年10月15日（本人翻译）`,
+p2:[`他提到一本他喜欢的书名：Walter Gutman 写的 <i>You Only Have to Get Rich Once</i>（《你只需要富一次》）。如果你已经有1.1亿美元，变成1.2亿美元，对你的生活毫无改变；但失去一切，会改变一切。所以，再多的额外收益，也不值得去冒哪怕很小的破产风险。`,
+`Berkshire 避免大举借债，也是同样的道理。没有杠杆的人，可以错一段时间，仍然站得住。`],
+chain:[`非常聪明的人，非常自信的模型`,`大量借来的钱`,`市场走出了模型认为几乎不可能的行情`,`债主要求还钱，资产被迫低价卖出`,`差点倒闭，最后被救`],
+chainCap:`为本页绘制的简化示意。`,
+calcH:`动手试试：亏损回本计算器`,
+calcIntro:`亏损和收益并不对称。大亏之后，你需要大得多的涨幅，才能回到原点。`,
+calc:{loss:`如果你亏了`,need:`回本需要的涨幅`,left:`{amt} 剩下的金额`,lossBar:`亏损`,needBar:`回本所需`},
+calcNote:`公式：亏损 L% 之后，需要 L ÷ (100 − L) × 100% 的涨幅才能回本。亏 50%，就要涨 100%。本金跟随上面的复利实验室。`},
+s7:{h:`没人看得见的错误`,
+p:[`巴菲特把错误分成两种。"做错"（commission）是做了错的事，比如买错了东西；"错过"（omission）是没有做本该做的事。第一种会出现在你的账户里，第二种在哪里都看不到。`,
+`他说自己最大的错误都是"错过"：看得懂、却还是没买的东西。他举了克林顿医疗改革方案前后的医疗股，以及八十年代中期的房利美（Fannie Mae）。"做错"的例子，他提到了全美航空（US Air）的优先股。`],
+comH:`做错：看得见`, com:[`买错了`,`买贵了`,`会出现在账户里`],
+omiH:`错过：看不见`, omi:[`看懂了，却没行动`,`本可以得到的增长`,`哪里都不会显示`],
+p2:[`这不是说什么都要买。意思是：当你做足功课、真的看懂、价格也合适时，按兵不动同样是一个决定，有时还是最贵的那个。耐心是等待对的机会；瘫痪是机会就在眼前，却还是不动。`]},
+s8:{h:`买任何东西之前的六个问题`,
+intro:`巴菲特演讲时没有用幻灯片。这六个问题是我根据他整场演讲的内容整理的。只要有一个答案是"否"，就停下，或者回去再学。`,
+start:`一个想法`,
+gates:[`我看得懂这门生意吗？`,`它有能持久的护城河吗？`,`它的资本回报好吗？`,`我信任经营它的人吗？`,`价格合理吗？`,`如果我错了，我承受得住吗？`],
+no:`否 → 停下或再学`, yes:`是`,
+end:`买入，然后持续关注生意本身，而不是每天的股价`,
+p2:[`关于分散投资，他给了两个答案。大多数不想研究企业的人，买指数基金就好。真正懂企业的人，他说大约六家好公司就够了，再多往往只会拉低平均水平。`]},
+s9:{h:`用在生活里`,
+p:[`最后一个问题是：怎样才能活得更快乐？他的回答几乎和钱无关。做你喜欢的工作，和你喜欢、欣赏的人一起共事。他说，只因为写在简历上好看，就一直接受自己不喜欢的工作，是说不通的。`,
+`他还说，自己不会为了钱结婚。他也谈到了运气，提出了他所说的"卵巢彩票"：想象你必须在不知道会生在哪个国家、哪个家庭之前，先选择出生的地方。他说自己很幸运，生在美国，拥有一项市场愿意高价买单的本事。`],
+capH:`你可以积累的四种资本`,
+caps:[[`知识`,`你懂什么，以及你的能力圈到哪里为止。`],[`信任`,`你不在场时，别人怎么说你。`],[`金钱`,`在你休息时也继续工作的储蓄和资产。`],[`品格`,`第2部分讲的习惯，每天去做。`]],
+capCap:`这是我根据他的观点整理的框架。`},
+own:{h:`作为马来西亚和印尼的联盟营销者，我的收获`,
+note:`以下是我自己的分析，不是来源里的发现。`,
+cards:[
+[`先买后付是小号的 LTCM`,`先买后付、信用卡和网络贷款（印尼叫 pinjol）都像杠杆：东西今天到手，钱以后再还，出了差错还要付罚款。巴菲特从 LTCM 得出的道理在这里同样适用：别拿房租或学费去冒险，换你不需要的东西。`],
+[`便宜货就是烟蒂股`,`佣金高的便宜货，也许能赚一次。东西坏了，买家记住的是我的脸，不是品牌。好产品会被回购，持续带来收入，时间站在我这边。我宁愿每单少赚一点，卖我愿意推荐第二次的东西。`],
+[`我的能力圈，就是我用过的东西`,`没试过的，就在我的圈外。每天在用的护肤品，可以；看不懂的投资 App，不行，佣金再高也不行。说一句"这个我不懂"，完全没问题。`],
+[`粉丝数不是护城河`,`粉丝再多，一次算法调整就可能缩水。真正的护城河，是那些因为我上次推荐得对、所以再回来的人。`],
+[`我的"错过"都很无聊`,`没开始的储蓄、一拖再拖的课程、总说"下个月"开始的习惯。这些都不会显示为亏损，而是在以后变成我没有的选择。`],
+[`每年玩一次10%游戏`,`写下那两张清单。从"买入"那边挑一个习惯去培养，从"做空"那边挑一个去改掉。就这样。很小，但会慢慢累积。`]]},
+check:{h:`收藏这个：每日自查`,
+items:[`今天我守信了吗？哪怕是小事。`,`我练习了"买入"清单上的一个习惯吗？`,`我有没有待在自己懂的范围里？`,`我有没有花时间和我欣赏的人在一起？`,`我有没有把时间或钱放在会成长的东西上？`,`我有没有避免拿需要的东西去冒险，换不需要的东西？`,`我是冷静地做决定，而不是出于恐惧或兴奋吗？`,`有没有什么我看得懂、却一直拖着没做的事？`],
+reset:`清除勾选`, saved:`勾选只保存在这个浏览器里。`},
+cav:{h:`请注意`, items:[
+[`不是理财建议。`,`这是一份学习笔记，没有任何内容在叫你买或卖任何东西。做重大财务决定之前，请咨询持牌顾问。`],
+[`转述并简化。`,`巴菲特的观点是我根据公开文字稿，用自己的话整理的。只引用了两句很短的话，在这个版本里都是我自己的翻译。完整演讲很长，想看全貌请去读文字稿或看视频。`],
+[`独立内容。`,`本页与沃伦·巴菲特、Berkshire Hathaway 或佛罗里达大学没有任何关联，也未获得其认可。提到的公司名称，只是因为它们出现在演讲中。`],
+[`是我的图，不是他的幻灯片。`,`图解、六个问题和计算器，都是我对他观点的示意。计算器假设每年回报固定，不计税费和通胀。`],
+[`个人观点。`,`本文观点仅代表本人，不代表任何机构。`],
+[`隐私。`,`计算器只在你的浏览器里运行。清单的勾选只保存在这台设备的这个浏览器里，不会发送给我或任何人。本页会从 Google Fonts 加载字体。这符合马来西亚《2010年个人数据保护法》（PDPA）和印度尼西亚《个人数据保护法》（UU PDP，2022年第27号法律）的精神。`],
+[`AI 辅助。`,`本文的研究和写作使用了 AI 工具辅助，事实已对照下方所列来源核对。`]]},
+srcH:`来源与致谢`,
+srcIntro:`演讲中的所有观点都属于沃伦·巴菲特。感谢佛罗里达大学和 Graham-Buffett 教学基金举办这场演讲，也感谢整理并分享文字稿的人。`,
+bio:`Reka Amorra 为马来西亚和印尼的读者撰写关于联盟营销、理财基础与创作者生活的短篇研究简报和学习笔记。`,
+copy:`© 2026 Reka Amorra，学习系列`
+}
+};
+
+/* Sources: the same list for every language. All public. */
+var SRC = [
+['Warren Buffett, Lecture at the University of Florida School of Business, 15 October 1998. Transcript (PDF), via Intelligent Investor Club','https://www.rbcpa.com/wp-content/uploads/2016/12/Buffett_UofFL_19981015.pdf'],
+['Video of the lecture (YouTube search)','https://www.youtube.com/results?search_query=Warren+Buffett+University+of+Florida+1998+lecture'],
+['Warrington College of Business, University of Florida: "Warren Buffett to MBA students: This is what sets apart a big winner from the rest of the pack" (2019)','https://warrington.ufl.edu/news/warren-buffett-to-mba-students-this-is-what-sets-apart-a-big-winner-from-the-rest-of-the-pack'],
+['Novel Investor: "Buffett\'s Lessons from Long Term Capital Management" (excerpt from the Q&amp;A, source of the LTCM quote)','https://novelinvestor.com/buffetts-lessons-long-term-capital-management/'],
+['Federal Reserve History: "Near Failure of Long-Term Capital Management" (14 firms, US$3.6 billion, September 1998)','https://www.federalreservehistory.org/essays/ltcm-near-failure'],
+['Fortune: "A House Built on Sand" (26 October 1998), on the Buffett group\'s offer for LTCM','https://money.cnn.com/magazines/fortune/fortune_archive/1998/10/26/250015/index.htm'],
+['Barchart: Buffett\'s 1998 remarks on borrowing in Japan at 1%','https://www.barchart.com/story/news/31967966/warren-buffett-once-avoided-japans-very-low-returns-despite-1-rates-now-hes-amassed-a-23-billion-position'],
+['Berkshire Hathaway news release, 31 August 2020: stakes in five Japanese trading companies (copy of the release)','https://blog.umd.edu/davidkass/?p=3005'],
+['Berkshire Hathaway news releases, 2020','https://berkshirehathaway.com/news/2020news.html'],
+['Fortune: Berkshire\'s Japan investment (31 August 2020)','https://fortune.com/2020/08/31/warren-buffett-japan-investment-strategy/'],
+['Walter K. Gutman, <i>You Only Have to Get Rich Once</i> (book title mentioned by Buffett in the talk)','']
+];
+
+var CUR = {
+  MYR:{sym:"RM", amt:10000, max:100000000},
+  IDR:{sym:"Rp", amt:30000000, max:1000000000000},
+  USD:{sym:"US$", amt:10000, max:100000000}
+};
+
+var S = {cur:null, amt:null, years:30, low:5, high:15, loss:50};
+var cur = "en";
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function P(a){ return a.map(function(x){ return "<p>"+x+"</p>"; }).join(""); }
+function LI(a){ return a.map(function(x){ return "<li>"+x+"</li>"; }).join(""); }
+function H(n,t){ return '<h2 class="sec" id="s'+n+'"><span class="num">'+n+'</span><span>'+t+'</span></h2>'; }
+function flow(a){
+  var cls=["","c2","c3","c4","c5"], o='<div class="flow">';
+  for(var i=0;i<a.length;i++){
+    if(i) o+='<div class="arr" aria-hidden="true">↓</div>';
+    o+='<div class="fbox '+cls[Math.min(i,cls.length-1)]+'">'+a[i]+'</div>';
+  }
+  return o+'</div>';
+}
+
+function render(l){
+  var t=C[l], s1=t.s1, s2=t.s2, s3=t.s3, s4=t.s4, s5=t.s5, s6=t.s6, s7=t.s7, s8=t.s8, s9=t.s9, i, o="";
+  o+='<span class="kicker">'+t.kicker+'</span>';
+  o+='<h1>'+t.title+'</h1><p class="sub">'+t.sub+'</p><div class="by">'+t.by+'</div>';
+  o+='<div class="btnrow"><a class="btn li-link" target="_blank" rel="noopener">'+t.comment+'</a></div>';
+  o+='<div class="box tldr"><h2>'+t.tldrH+'</h2><ul>'+LI(t.tldr)+'</ul></div>';
+  o+=P(t.intro);
+  o+='<div class="tiles">';
+  for(i=0;i<4;i++) o+='<div class="tile t'+(i+1)+'"><b>'+t.tiles[i][0]+'</b><span>'+t.tiles[i][1]+'</span></div>';
+  o+='</div><p class="note">'+t.tileNote+'</p>';
+
+  // 1
+  o+=H(1,s1.h)+P(s1.p);
+  o+='<div class="cols"><div class="card buy"><h3>'+s1.buyH+'</h3><ul>'+LI(s1.buy)+'</ul></div><div class="card short"><h3>'+s1.shortH+'</h3><ul>'+LI(s1.short)+'</ul></div></div>';
+  o+='<p class="note">'+s1.listNote+'</p>';
+  o+='<h3 class="subh">'+s1.iieH+'</h3>';
+  o+='<div class="iie"><span class="pill key">'+s1.tags[0]+'</span><span class="x">×</span><span class="pill">'+s1.tags[1]+'</span><span class="x">×</span><span class="pill">'+s1.tags[2]+'</span></div>';
+  o+='<p class="note">'+s1.iieCap+'</p>'+P(s1.iie);
+
+  // 2
+  o+=H(2,s2.h)+P(s2.p)+flow(s2.chain)+'<p class="note">'+s2.chainCap+'</p>'+P(s2.p2);
+
+  // 3
+  o+=H(3,s3.h)+P(s3.p);
+  o+='<div class="quote"><q>'+s3.quote+'</q><span>'+s3.quoteBy+'</span></div>';
+  o+=P(s3.p2);
+  o+='<div class="cmp"><div class="card cig"><h3>'+s3.cmpA+'</h3><dl>';
+  for(i=0;i<s3.rows.length;i++) o+='<dt>'+s3.rows[i][0]+'</dt><dd>'+s3.rows[i][1]+'</dd>';
+  o+='</dl></div><div class="card won"><h3>'+s3.cmpB+'</h3><dl>';
+  for(i=0;i<s3.rows.length;i++) o+='<dt>'+s3.rows[i][0]+'</dt><dd>'+s3.rows[i][2]+'</dd>';
+  o+='</dl></div></div>';
+  var L=s3.lab;
+  o+='<div class="lab" id="lab"><h3>'+s3.labH+'</h3><p class="note" style="margin-top:2px">'+s3.labIntro+'</p>';
+  o+='<div class="ctrls">';
+  o+='<label>'+L.amount+'<input type="number" id="amt" min="0" step="any" inputmode="decimal"></label>';
+  o+='<label>'+L.cur+'<select id="cur"><option value="MYR">RM (MYR)</option><option value="IDR">Rp (IDR)</option><option value="USD">US$ (USD)</option></select></label>';
+  o+='<label>'+L.years+': <b id="yv"></b><input type="range" id="years" min="5" max="40" step="1"></label>';
+  o+='<label>'+L.low+': <b id="lv"></b> '+L.perYear+'<input type="range" id="low" min="1" max="12" step="1"></label>';
+  o+='<label>'+L.high+': <b id="hv"></b> '+L.perYear+'<input type="range" id="high" min="5" max="25" step="1"></label>';
+  o+='</div>';
+  o+='<div class="legend"><span><i class="lo"></i>'+L.low+' (<span id="lgl"></span>%)</span><span><i class="hi"></i>'+L.high+' (<span id="lgh"></span>%)</span></div>';
+  o+='<div class="chartwrap" id="cw"><svg id="chart" role="img" aria-label="'+esc(L.chart)+'"></svg><div class="tip" id="tip"></div></div>';
+  o+='<div class="outs"><div class="out lo"><span>'+L.lowOut+'</span><b id="lo"></b></div><div class="out hi"><span>'+L.highOut+'</span><b id="hi"></b></div></div>';
+  o+='<p class="ratio" id="ratio"></p><p class="note">'+s3.labNote+'</p></div>';
+
+  // 4
+  o+=H(4,s4.h)+P(s4.p);
+  o+='<div class="tn"><div class="card then"><h3>1998</h3><p>'+s4.then+'</p></div><div class="card now"><h3>2020</h3><p>'+s4.now+'</p></div></div>';
+  o+=P(s4.p2);
+
+  // 5
+  var c=s5.circ;
+  o+=H(5,s5.h)+P(s5.p);
+  o+='<div class="circ"><svg viewBox="0 0 460 330" role="img" aria-label="'+esc(c.in1+' '+c.in2+' / '+c.mid+' / '+c.out)+'">'+
+     '<circle cx="230" cy="168" r="156" fill="#fdeaea" stroke="#f3c4c4" stroke-width="2"/>'+
+     '<circle cx="230" cy="190" r="112" fill="#fff0e8" stroke="#f6d3c0" stroke-width="2"/>'+
+     '<circle cx="230" cy="214" r="68" fill="#e8f6ef" stroke="#bfe5d1" stroke-width="2"/>'+
+     '<g font-family="Inter,Arial,sans-serif" text-anchor="middle" font-weight="700">'+
+     '<text x="230" y="44" font-size="16" fill="#8a2b2b">'+esc(c.out)+'</text>'+
+     '<text x="230" y="112" font-size="16" fill="#8a4a14">'+esc(c.mid)+'</text>'+
+     '<text x="230" y="208" font-size="16" fill="#14633f">'+esc(c.in1)+'</text>'+
+     '<text x="230" y="230" font-size="15" fill="#14633f" font-weight="600">'+esc(c.in2)+'</text>'+
+     '</g></svg></div><p class="note">'+s5.circCap+'</p>';
+  o+=P(s5.p2);
+
+  // 6
+  o+=H(6,s6.h)+P(s6.p);
+  o+='<div class="quote"><q>'+s6.quote+'</q><span>'+s6.quoteBy+'</span></div>';
+  o+=P(s6.p2)+flow(s6.chain)+'<p class="note">'+s6.chainCap+'</p>';
+  var K=s6.calc;
+  o+='<div class="lab" id="calc"><h3>'+s6.calcH+'</h3><p class="note" style="margin-top:2px">'+s6.calcIntro+'</p>';
+  o+='<div class="ctrls" style="grid-template-columns:1fr"><label>'+K.loss+': <b id="lossv"></b>%<input type="range" id="loss" min="5" max="95" step="5"></label></div>';
+  o+='<div class="bars"><div class="brow"><span>'+K.lossBar+'</span><div class="btrack"><div class="bfill l" id="bl"></div></div></div>';
+  o+='<div class="brow"><span>'+K.needBar+'</span><div class="btrack"><div class="bfill n" id="bn"></div></div></div></div>';
+  o+='<div class="outs"><div class="out need"><span>'+K.need+'</span><b id="need"></b></div><div class="out loss"><span id="leftl"></span><b id="left"></b></div></div>';
+  o+='<p class="note">'+s6.calcNote+'</p></div>';
+
+  // 7
+  o+=H(7,s7.h)+P(s7.p);
+  o+='<div class="cols"><div class="card com"><h3>'+s7.comH+'</h3><ul>'+LI(s7.com)+'</ul></div><div class="card omi"><h3>'+s7.omiH+'</h3><ul>'+LI(s7.omi)+'</ul></div></div>';
+  o+=P(s7.p2);
+
+  // 8
+  o+=H(8,s8.h)+'<p>'+s8.intro+'</p>';
+  o+='<div class="gates"><div class="gstart">'+s8.start+'</div>';
+  for(i=0;i<s8.gates.length;i++){
+    o+='<div class="garr">↓'+(i? ' '+s8.yes : '')+'</div>';
+    o+='<div class="gate"><span class="gq"><b>'+(i+1)+'</b>'+s8.gates[i]+'</span><span class="gno">'+s8.no+'</span></div>';
+  }
+  o+='<div class="garr">↓ '+s8.yes+'</div><div class="gend">'+s8.end+'</div></div>';
+  o+=P(s8.p2);
+
+  // 9
+  o+=H(9,s9.h)+P(s9.p);
+  o+='<h3 class="subh">'+s9.capH+'</h3><div class="caps">';
+  var cc=["c-k","c-t","c-m","c-c"];
+  for(i=0;i<4;i++) o+='<div class="cap '+cc[i]+'"><b>'+s9.caps[i][0]+'</b><span>'+s9.caps[i][1]+'</span></div>';
+  o+='</div><p class="note">'+s9.capCap+'</p>';
+
+  // 10: own analysis
+  o+=H(10,t.own.h)+'<p class="ownline">'+t.own.note+'</p><div class="steps">';
+  for(i=0;i<t.own.cards.length;i++) o+='<div class="step"><div class="badge">'+(i+1)+'</div><div><h3>'+t.own.cards[i][0]+'</h3><p>'+t.own.cards[i][1]+'</p></div></div>';
+  o+='</div>';
+
+  // checklist
+  o+='<div class="box save"><h2>'+t.check.h+'</h2>';
+  for(i=0;i<t.check.items.length;i++) o+='<label class="chk"><input type="checkbox" data-i="'+i+'"><span>'+t.check.items[i]+'</span></label>';
+  o+='<button type="button" class="linkbtn" id="clr">'+t.check.reset+'</button> <span class="note">'+t.check.saved+'</span></div>';
+
+  // caveats
+  o+='<div class="box caveats"><h2>'+t.cav.h+'</h2><ul>';
+  for(i=0;i<t.cav.items.length;i++) o+='<li><b>'+t.cav.items[i][0]+'</b> '+t.cav.items[i][1]+'</li>';
+  o+='</ul></div>';
+
+  // sources
+  o+='<details><summary>'+t.srcH+'</summary><p class="note">'+t.srcIntro+'</p><ol>';
+  for(i=0;i<SRC.length;i++){
+    o+='<li>'+SRC[i][0]+(SRC[i][1]? ': <a href="'+SRC[i][1]+'" target="_blank" rel="noopener">'+SRC[i][1].replace(/^https?:\/\/(www\.)?/,'').split('/')[0]+'</a>' : '')+'</li>';
+  }
+  o+='</ol></details>';
+
+  o+='<div class="btnrow"><a class="btn li-link" target="_blank" rel="noopener">'+t.comment+'</a></div>';
+  o+='<div class="bio"><div class="av">RA</div><div>'+t.bio+'</div></div>';
+  o+='<footer>'+t.copy+'</footer>';
+  return o;
+}
+
+/* ---------- number formatting ---------- */
+function fmt(n){
+  var t=C[cur], sym=CUR[S.cur].sym;
+  try{ return sym+Math.round(n).toLocaleString(t.loc,{maximumFractionDigits:0}); }
+  catch(e){ return sym+Math.round(n); }
+}
+function fmtC(n){
+  var t=C[cur], sym=CUR[S.cur].sym;
+  try{ return sym+new Intl.NumberFormat(t.loc,{notation:"compact",maximumFractionDigits:1}).format(n); }
+  catch(e){ return sym+Math.round(n); }
+}
+function ratioTxt(x){
+  var t=C[cur];
+  var v; try{ v=x.toLocaleString(t.loc,{maximumFractionDigits:1}); }catch(e){ v=x.toFixed(1); }
+  return t.s3.lab.ratio.replace("{x}",v);
+}
+
+/* ---------- compounding lab ---------- */
+var G={x0:64,x1:612,y0:24,y1:246}, VW=640, VH=290;
+function series(r){ var a=[]; for(var y=0;y<=S.years;y++) a.push(S.amt*Math.pow(1+r/100,y)); return a; }
+function niceMax(v){
+  if(v<=0) return 1;
+  var p=Math.pow(10,Math.floor(Math.log10(v))), m=v/p;
+  var n = m<=1?1: m<=2?2: m<=2.5?2.5: m<=5?5: 10;
+  return n*p;
+}
+function drawChart(){
+  var svg=document.getElementById("chart"); if(!svg) return;
+  var cw=document.getElementById("cw");
+  VW=Math.round(Math.max(300,Math.min(640,cw.clientWidth||640)));
+  VH= VW<480 ? 250 : 290;
+  svg.setAttribute("viewBox","0 0 "+VW+" "+VH);
+  var lo=series(S.low), hi=series(S.high), top=niceMax(Math.max(hi[hi.length-1],lo[lo.length-1]));
+  var maxLen=0; for(var q=1;q<=4;q++) maxLen=Math.max(maxLen,fmtC(top*q/4).length);
+  G={x0: Math.min(96, Math.round(14+7.2*maxLen)), x1: VW-34, y0:20, y1: VH-46};
+  var X=function(y){ return G.x0+(G.x1-G.x0)*y/S.years; };
+  var Y=function(v){ return G.y1-(G.y1-G.y0)*v/top; };
+  var o='', i;
+  for(i=0;i<=4;i++){
+    var v=top*i/4, yy=Y(v);
+    o+='<line x1="'+G.x0+'" x2="'+G.x1+'" y1="'+yy+'" y2="'+yy+'" stroke="'+(i? '#eef1f5':'#cfd8e3')+'" stroke-width="1"/>';
+    o+='<text x="'+(G.x0-8)+'" y="'+(yy+4)+'" text-anchor="end" font-size="12" fill="#5b6b7b" font-family="Inter,Arial,sans-serif">'+esc(i? fmtC(v):"0")+'</text>';
+  }
+  var steps=S.years<=10?S.years: (S.years<=20?4:5);
+  for(i=0;i<=steps;i++){
+    var yr=Math.round(S.years*i/steps);
+    o+='<text x="'+X(yr)+'" y="'+(G.y1+20)+'" text-anchor="middle" font-size="12" fill="#5b6b7b" font-family="Inter,Arial,sans-serif">'+yr+'</text>';
+  }
+  o+='<text x="'+((G.x0+G.x1)/2)+'" y="'+(G.y1+38)+'" text-anchor="middle" font-size="12" fill="#5b6b7b" font-family="Inter,Arial,sans-serif">'+esc(C[cur].s3.lab.years)+'</text>';
+  function path(a){ var d=''; for(var k=0;k<a.length;k++) d+=(k?'L':'M')+X(k).toFixed(1)+' '+Y(a[k]).toFixed(1); return d; }
+  o+='<path d="'+path(lo)+'" fill="none" stroke="#f47230" stroke-width="2.5" stroke-dasharray="7 5" stroke-linecap="round" stroke-linejoin="round"/>';
+  o+='<path d="'+path(hi)+'" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>';
+  // direct end labels in ink
+  var ly=Y(lo[lo.length-1]), hy=Y(hi[hi.length-1]);
+  if(Math.abs(ly-hy)<16) ly=hy+16;
+  o+='<text x="'+(G.x1+4)+'" y="'+(hy+4)+'" font-size="12" font-weight="700" fill="#13263a" font-family="Inter,Arial,sans-serif">'+S.high+'%</text>';
+  o+='<text x="'+(G.x1+4)+'" y="'+(Math.min(ly,G.y1)+4)+'" font-size="12" font-weight="700" fill="#13263a" font-family="Inter,Arial,sans-serif">'+S.low+'%</text>';
+  // hover layer
+  o+='<g id="hov" style="display:none"><line id="hl" y1="'+G.y0+'" y2="'+G.y1+'" stroke="#9aa7b4" stroke-width="1"/>'+
+     '<circle id="hd1" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/><circle id="hd2" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/></g>';
+  o+='<rect id="hit" x="'+(G.x0-10)+'" y="0" width="'+(G.x1-G.x0+20)+'" height="'+(G.y1+10)+'" fill="transparent"/>';
+  svg.innerHTML=o;
+
+  var hit=document.getElementById("hit"), tip=document.getElementById("tip"), hov=document.getElementById("hov");
+  function move(ev){
+    var r=svg.getBoundingClientRect(), sx=(ev.clientX-r.left)*VW/r.width;
+    var yr=Math.max(0,Math.min(S.years,Math.round((sx-G.x0)/(G.x1-G.x0)*S.years)));
+    var xx=X(yr);
+    hov.style.display="";
+    document.getElementById("hl").setAttribute("x1",xx); document.getElementById("hl").setAttribute("x2",xx);
+    var d1=document.getElementById("hd1"), d2=document.getElementById("hd2");
+    d1.setAttribute("cx",xx); d1.setAttribute("cy",Y(lo[yr])); d2.setAttribute("cx",xx); d2.setAttribute("cy",Y(hi[yr]));
+    var L=C[cur].s3.lab;
+    tip.innerHTML='<b>'+esc(L.yr)+' '+yr+'</b><br>'+S.high+'%: <b>'+esc(fmt(hi[yr]))+'</b><br>'+S.low+'%: <b>'+esc(fmt(lo[yr]))+'</b>';
+    tip.style.display="block";
+    var px=xx*r.width/VW, tw=tip.offsetWidth;
+    var left = px+12+tw > r.width ? px-12-tw : px+12;
+    tip.style.left=Math.max(0,left)+"px"; tip.style.top="8px";
+  }
+  function leave(){ hov.style.display="none"; tip.style.display="none"; }
+  hit.addEventListener("pointermove",move); hit.addEventListener("pointerdown",move); hit.addEventListener("pointerleave",leave);
+}
+
+function fit(id){
+  var el=document.getElementById(id); if(!el) return;
+  el.style.fontSize="";
+  var fs=parseFloat(getComputedStyle(el).fontSize);
+  while(el.scrollWidth>el.clientWidth+1 && fs>13){ fs-=1; el.style.fontSize=fs+"px"; }
+}
+function updateLab(){
+  var lo=S.amt*Math.pow(1+S.low/100,S.years), hi=S.amt*Math.pow(1+S.high/100,S.years);
+  document.getElementById("yv").textContent=S.years;
+  document.getElementById("lv").textContent=S.low;
+  document.getElementById("hv").textContent=S.high;
+  document.getElementById("lgl").textContent=S.low;
+  document.getElementById("lgh").textContent=S.high;
+  document.getElementById("lo").textContent=fmt(lo);
+  document.getElementById("hi").textContent=fmt(hi);
+  document.getElementById("ratio").textContent= lo>0 ? ratioTxt(hi/lo) : "";
+  fit("lo"); fit("hi");
+  drawChart();
+  updateCalc();
+}
+function updateCalc(){
+  var L=S.loss, need=100*L/(100-L), left=S.amt*(1-L/100), k=C[cur].s6.calc;
+  document.getElementById("lossv").textContent=L;
+  var scale=Math.max(100,Math.min(need,1000));
+  var bl=document.getElementById("bl"), bn=document.getElementById("bn");
+  bl.style.width=(100*L/scale)+"%"; bl.textContent="−"+L+"%";
+  bn.style.width=(100*Math.min(need,scale)/scale)+"%";
+  var nv; try{ nv=need.toLocaleString(C[cur].loc,{maximumFractionDigits:1}); }catch(e){ nv=need.toFixed(1); }
+  bn.textContent="+"+nv+"%";
+  document.getElementById("need").textContent="+"+nv+"%";
+  document.getElementById("leftl").textContent=k.left.replace("{amt}",fmt(S.amt));
+  document.getElementById("left").textContent=fmt(left);
+  fit("left");
+}
+function bindLab(){
+  var amt=document.getElementById("amt"), cu=document.getElementById("cur");
+  amt.value=S.amt; cu.value=S.cur;
+  document.getElementById("years").value=S.years;
+  document.getElementById("low").value=S.low;
+  document.getElementById("high").value=S.high;
+  document.getElementById("loss").value=S.loss;
+  amt.addEventListener("input",function(){
+    var v=parseFloat(amt.value); if(!isFinite(v)||v<0) v=0;
+    S.amt=Math.min(v,CUR[S.cur].max); updateLab();
+  });
+  cu.addEventListener("change",function(){ S.cur=cu.value; S.amt=CUR[S.cur].amt; amt.value=S.amt; updateLab(); });
+  document.getElementById("years").addEventListener("input",function(e){ S.years=+e.target.value; updateLab(); });
+  document.getElementById("low").addEventListener("input",function(e){
+    S.low=+e.target.value; if(S.low>=S.high){ S.high=Math.min(25,S.low+1); document.getElementById("high").value=S.high; } updateLab(); });
+  document.getElementById("high").addEventListener("input",function(e){
+    S.high=+e.target.value; if(S.high<=S.low){ S.low=Math.max(1,S.high-1); document.getElementById("low").value=S.low; } updateLab(); });
+  document.getElementById("loss").addEventListener("input",function(e){ S.loss=+e.target.value; updateCalc(); });
+  updateLab();
+}
+
+/* ---------- checklist (remembered on this device only) ---------- */
+var CK="reka-ls001-buffett-checklist";
+function bindChecks(){
+  var saved={}; try{ saved=JSON.parse(localStorage.getItem(CK)||"{}"); }catch(e){}
+  var boxes=document.querySelectorAll(".chk input");
+  for(var i=0;i<boxes.length;i++){
+    (function(b){
+      var id=b.getAttribute("data-i"); b.checked=!!saved[id];
+      b.addEventListener("change",function(){ saved[id]=b.checked; try{ localStorage.setItem(CK,JSON.stringify(saved)); }catch(e){} });
+    })(boxes[i]);
+  }
+  document.getElementById("clr").addEventListener("click",function(){
+    saved={}; try{ localStorage.removeItem(CK); }catch(e){}
+    for(var j=0;j<boxes.length;j++) boxes[j].checked=false;
+  });
+}
+
+function setLi(){
+  var u=LINKEDIN_POST_URL||"https://www.linkedin.com/";
+  var a=document.querySelectorAll(".li-link");
+  for(var i=0;i<a.length;i++) a[i].href=u;
+}
+
+function apply(l){
+  if(!C[l]) l="en";
+  cur=l;
+  if(S.cur===null){ S.cur=C[l].cur; S.amt=CUR[S.cur].amt; }
+  document.documentElement.lang=C[l].html;
+  document.title=C[l].title.replace(/<[^>]+>/g,"");
+  document.getElementById("root").innerHTML=render(l);
+  var bs=document.querySelectorAll("#langs button");
+  for(var j=0;j<bs.length;j++) bs[j].className=(bs[j].getAttribute("data-l")===l)?"on":"";
+  bindLab(); bindChecks(); setLi();
+  try{ history.replaceState(null,"","#"+l); }catch(e){}
+}
+
+document.getElementById("langs").addEventListener("click",function(e){
+  var b=e.target.closest("button"); if(!b) return;
+  var y=window.scrollY; apply(b.getAttribute("data-l")); window.scrollTo(0,y);
+});
+var rz; window.addEventListener("resize",function(){ clearTimeout(rz); rz=setTimeout(function(){ if(document.getElementById("chart")){ drawChart(); fit("lo"); fit("hi"); fit("left"); } },150); });
+var h=(location.hash||"").replace("#","");
+apply(C[h]?h:"en");
+</script>
+</body>
+</html>
